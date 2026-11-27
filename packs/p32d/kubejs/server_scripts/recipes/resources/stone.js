@@ -43,7 +43,7 @@ ServerEvents.recipes((event) => {
     .mixing(
       [CreateItem.of("minecraft:netherrack", 0.8)],
       [
-        "#c:cobblestones",
+        Ingredient.of("#c:cobblestones"),
         "create:cinder_flour",
         Fluid.of("minecraft:lava", 750),
       ],
@@ -68,6 +68,13 @@ ServerEvents.recipes((event) => {
 
   // --- Prismarine (alt) ---
   channeling("supplementaries:flint_block", [{ id: "minecraft:prismarine" }]);
+
+  // --- Prismarine Bricks ---
+  event.shaped(
+    Item.of("minecraft:prismarine_bricks", 8),
+    ["AA ", "AA ", "   "],
+    { A: "create_aquatic_ambitions:prismarine_alloy" },
+  );
 
   // --- Sulfur caves ---
   event.recipes.create.filling("minecraft:cinnabar", [

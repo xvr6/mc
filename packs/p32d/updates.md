@@ -1,5 +1,33 @@
 # Update Changelogs
 
+## Update v3.2.9
+
+### Mods
+
+As always, more updates and addiitons occured, these are just the notable ones!
+
+- Additions:
+  - [Dashpanels](https://www.curseforge.com/minecraft/mc-mods/dashpanels)
+    - We _aleady_ have mods that add similar things, however this one is required
+      by let it walk
+  - [More MobGriefing Options](https://modrinth.com/mod/more-mobgriefing-options)
+    - More contol over mob griefing in a server setting. Of note, mob gireding must
+      be _on_ for allays to have any functionality
+    - With how configured on the server, this is fixed.
+  - [Windswept](https://modrinth.com/mod/windswept) & [Windswept Delights](https://modrinth.com/mod/windswept-delights)
+  - [Wildscapes](https://www.curseforge.com/minecraft/mc-mods/wildscapes)
+- Notable Updates:
+  - [Let it Walk!](https://www.curseforge.com/minecraft/mc-mods/let-it-walk/files/9867986)
+  - [Create Propulsion: Simulated](https://modrinth.com/mod/create-propulsion-simulated/version/im6InMNC)
+
+### Recipes/kjs
+
+- New recipe for creating Prismarine Bricks; 4x prismarine alloy -> 8 bricks
+- Loconautics coupler recipe adjusted
+- Fixed heated mixing recipe for netherrack
+- Change recipe for industrial alternator casing from copper sheet to brass sheet
+- Internal pack fixes to config files
+
 ## Update v3.2.8
 
 ### Added Mods

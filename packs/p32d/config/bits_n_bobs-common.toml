@@ -82,3 +82,4 @@
 	#.
 	#Suppresses wooden cogwheels from other mods in favour of Bits 'n' Bobs' behaviour system. Intended for Create: Encased but may work with other mods with proper tags.
 	suppressExternalWoodenCogwheels = true
+

@@ -74,6 +74,25 @@ ServerEvents.recipes((event) => {
     })
     .id("kubejs:sequenced_assembly/industrial_crucible");
 
+  // --- Netherite alloying: 2 scrap + 180mB (was 120) gold -> 90mB (was 45mB) ---
+  // Re-added under the original id (replaces it); only the output amount changes.
+  event
+    .custom({
+      type: "createmetallurgy:alloying",
+      heat_requirement: "superheated",
+      ingredients: [
+        { item: "minecraft:netherite_scrap" },
+        { item: "minecraft:netherite_scrap" },
+        {
+          type: "neoforge:single",
+          amount: 180,
+          fluid: "createmetallurgy:molten_gold",
+        },
+      ],
+      results: [{ amount: 90, id: "createmetallurgy:molten_netherite" }],
+    })
+    .id("createmetallurgy:alloying/netherite");
+
   // --- Void steel: remove base recipe ---
   event.remove({ id: "createutilities:mixing/void_steel_ingot" });
 
