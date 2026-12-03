@@ -1,5 +1,42 @@
 # Update Changelogs
 
+## Update v3.2.9a
+
+> Updates and Botany Pot support for recently added mods
+
+### Mod Changes
+
+- Major update to [Starcatcher](https://modrinth.com/mod/starcatcher/version/4.0-NEOFORGE-1.21.1)
+- Debug update to Create Stuff 'N Additions; removal of mod that was no longer
+  needed to eradicate these bugs
+- Many other minor updates
+
+### New Botany Pot Inputs
+
+- Windswept
+  - Chestnut, Holly, Pine, and Flowering acacia saplings
+  - Ginger root, Wild ginger, Wild berries
+  - Roses and Rose bushes (red, blue, white, yellow)
+  - Bluebells, Foxglove, Lavender, Lion's tail, Lupine, Mimosa, Moss campion,
+    Nightshade, Yellow petals
+  - Brittlebush, Larkspur, Verbena, Desert lily (sand, terracotta, or dirt)
+  - Snowdrop (snow or dirt)
+  - Mossy, Dry mossy, Sandy, and Snowy sprouts; Gelisol grass
+- Wildscapes
+  - Cypress sapling
+  - Luminous mushroom, Rushes, Short rushes
+  - Duckweed (water)
+- Missed in previous updates
+  - Fly agaric & Blue roundhead mushrooms (grow Cluttered's mushroom logs)
+  - Dry, Damp, and Moist siltmarram (sand)
+  - Chorus twist, Warped endstone sprouts (end stone)
+
+### New Botany Pot Soils
+
+- Gelisol
+- Dry moss block
+- Blue netherrack
+
 ## Update v3.2.9
 
 ### Mods

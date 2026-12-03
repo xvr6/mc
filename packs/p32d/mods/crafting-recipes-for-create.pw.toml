@@ -1,13 +1,13 @@
 name = "Crafting Recipes For Create"
-filename = "Recipes For Create-1.2.1.jar"
+filename = "Recipes For Create-1.2.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/dFK7YEzQ/versions/y9cQ5oJM/Recipes%20For%20Create-1.2.1.jar"
+url = "https://cdn.modrinth.com/data/dFK7YEzQ/versions/oAKZY0Qc/Recipes%20For%20Create-1.2.2.jar"
 hash-format = "sha512"
-hash = "36c2fdae6504a9253beedfc82001327690ae683ad99236f5f81e9ef3b15834a4c6c189945735ea2fcd054c366eee6b3ba03c58fb6e5c8e510a3b721145053486"
+hash = "cddf2c855c3ed2f2f1f1ac68ab743ea59c14d88a8d72c6a520203e1ac27524bb34dcc41edfa7f2a1eff453c09f2a83331d7afe7da452e0725a720d3614f98e10"
 
 [update]
 [update.modrinth]
 mod-id = "dFK7YEzQ"
-version = "y9cQ5oJM"
+version = "oAKZY0Qc"

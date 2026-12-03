@@ -618,6 +618,18 @@ file = "kubejs/data/kubejs/loot_table/botanypots/plant/netherexp/crimson_sprouts
 hash = "ac677c541a47b26e71d4acafed449a3d6a81bb83545f855e7c3a739592354b6b"
 
 [[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/netherexp/damp_siltmarram.json"
+hash = "86feaeef80543435d138425222fd1c85f6e56082ab6dda7b4f7196e2df56a47a"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/netherexp/dry_siltmarram.json"
+hash = "ed1f70e24e75baa5f1dc6fcad95432375e50dc2923acd0fad09e23688c2d104d"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/netherexp/moist_siltmarram.json"
+hash = "357c82c1e705a898f0d0fbc740e1393f65cf20e3f284f50af576b1fa87ae9400"
+
+[[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/plant/netherexp/nether_wart_beard.json"
 hash = "0fe8f77d5a38319056f83ae6b9405351b18b7c72af7c7df7a45a575b5e1515d5"
 
@@ -648,6 +660,10 @@ hash = "47dad07940f311eadc2a926809de7e6da232ec8e0484b261ea428e72a5aa96aa"
 [[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/plant/netherexp/weeping_ivy.json"
 hash = "6b4100327bcf4d35d328d223cc7035e82ad44b568cd808b204e8c2f7a8b521af"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/quark/chorus_twist.json"
+hash = "e16cc1ffd7069900a8a974a2212e91c057aa18852c18e1c63701e3752be291a0"
 
 [[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/plant/quark/chorus_weeds.json"
@@ -714,12 +730,148 @@ file = "kubejs/data/kubejs/loot_table/botanypots/plant/unusualend/warped_bush.js
 hash = "1d9ebad4ed05e9f4d586d40c5de4851dfb1d01f7a5a10edd3bedc1c23d1a513d"
 
 [[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/unusualend/warped_endstone_sprouts.json"
+hash = "57f7f3830e304ea5fb752ec918a14e8c4e58ac1409d03efd0714ea5bc1bf7146"
+
+[[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/plant/unusualend/warped_sprouts.json"
 hash = "1ec6f512eddfe89d644689689cbcf13ccf348c4bd5008e20f65ea1b3918942cb"
 
 [[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/plant/unusualend/warped_squash_wedge.json"
 hash = "d7ea5a1a7bf05c8f51c4279d360685c430b3a30f929a9a2ef60cf8ec4a7a9145"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/wildscapes/duckweed.json"
+hash = "3386bbb656af97e2f4e663e7cf889dc68541d42e0aeffba252038bf30ff35bc3"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/wildscapes/luminous_mushroom.json"
+hash = "50b817c44f0bbed784f39bc0e6ff048ab9015389d56a3278a7ced04f9e6491b2"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/wildscapes/rushes.json"
+hash = "695841418f16390b18e3879ee4c2ef5a2cd9378d52d173167a99d770397db5be"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/wildscapes/short_rushes.json"
+hash = "0fafea096f024fc68a2b94081c3b99ebab1b0c6210d29063d68c601bf8e630a3"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/blue_rose.json"
+hash = "0303e08e1c7c8811569a9ce5aa252bc25e04b810cd3faf6f942d36af369aefdf"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/blue_rose_bush.json"
+hash = "aa3d0eb164e8ad4f70d80a55ace3c15b69da8a89459dba44a266713f393b18ac"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/bluebells.json"
+hash = "fef4ef3d27494fe01196c2a9026080eb99ef17b4c1d70567babd7e153fbd4a67"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/brittlebush.json"
+hash = "5c0c86e74a554b79a46485232abe2a44b7dbef2516fcb13c5efed0f68b240c97"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/desert_lily.json"
+hash = "3e9084a4fe76fd95ba736d3f469536ed3a3ec4feb190061f0b8e2d3b53c75c04"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/dry_mossy_sprouts.json"
+hash = "5f1d7307007ded20d1dd3ae8766a28322b6e25950d950ebdce8550ce3dff9cd0"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/foxglove.json"
+hash = "f2e0041351f57f1f19d4b1ca9b3436eb2bb471afd899d2690d0a713a042668fb"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/gelisol_grass.json"
+hash = "ea42ff2d9b178901c938e0e4ce625c9d579bac7dd638e5d220504b308bad6c58"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/ginger_root.json"
+hash = "e0ed7156486a6da84987ec375a507e095f0e0b0b2f5cc1449fe8f8edfe9ca3f2"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/larkspur.json"
+hash = "6938216701fa469ec61194e19f14f99085266e11bc9d9a92ca7c525fcb916a17"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/lavender.json"
+hash = "c579bc9ea6ccba1808ae89acb0a288ff66e989b176d51fb00cdcd81bc87690f2"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/lions_tail.json"
+hash = "ac6a750ede5e0c678d1c77e2894e0fa1cc0d3c0637ff4a4f0ebd82d7da38aa1f"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/lupine.json"
+hash = "f1757194fa0699f6a0d7ed804161c35c79271e2418ade2b32b34e1bb59ba3b15"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/mimosa.json"
+hash = "151175a5c70ca178306233fe38fac59fa8180d8e383226097c83eb11babbc79c"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/moss_campion.json"
+hash = "65d5fa09534554846c443721588373a79b81b62da601738894958966c9046b05"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/mossy_sprouts.json"
+hash = "4493a71000fef2deb995e27dc4aa56c0d95c21cf0727a8e8fc161d28b255abe1"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/nightshade.json"
+hash = "b115fd4ee01ca6181232f511628719de52886559b3aca4fa34ddeb3d9c208359"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/red_rose.json"
+hash = "1523c31409afcd829caf975355548fa68a9f224ec4c9a0c1ff50d531a725bb28"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/red_rose_bush.json"
+hash = "da888b611a540d6373ca1accb1746686bd57fefabd4fc719ffd7eab51d87d621"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/sandy_sprouts.json"
+hash = "07cb2a672531bdfef89c3ca0737d603190707ff753927f932b4ae57ce7bf7202"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/snowdrop.json"
+hash = "79fb603a6bd6a45e4d441788ef2997dcc7e356809ca9add4c3e67b0c856e4eaa"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/snowy_sprouts.json"
+hash = "f8eced7d64fcd79a3d495263b75f821eaebb7d16e88001dab8972904e4ae2f50"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/verbena.json"
+hash = "b5b43f558eae1a94f305c0bc77ac43a8f79a0cdcca171cbfb4e553f1d6c7c28f"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/white_rose.json"
+hash = "27f348a20d760e323bda4c1a1c398f800453faa41b329fc5d3062d8e90cfd655"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/white_rose_bush.json"
+hash = "1ad10353b9fbb5087ea60c994b5921733ddd0b5e161196899638736c910d503a"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/wild_berries.json"
+hash = "b2eb97e1735a1ab497736cdc6cf1db32bebec330c6079efc985920d2a1be12a0"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/yellow_petals.json"
+hash = "957473487495953e0154bd086e4b2e856cd18cbd3107c25d8e0dc630ebcbd04a"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/yellow_rose.json"
+hash = "f1c61ed024735949d3c5239eba90e6c87a306c38a30b0e059ccfc103d0b02b5b"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/plant/windswept/yellow_rose_bush.json"
+hash = "2a7860a6a9a3eb1af5e99d1d3ee0bdd4a63a3c5a1af5e7ca192880af4fb3f5e4"
 
 [[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/plant/yungscavebiomes/frost_lily.json"
@@ -734,12 +886,20 @@ file = "kubejs/data/kubejs/loot_table/botanypots/plant/yungscavebiomes/prickly_v
 hash = "0170c0a631975d31c7a3d1a479da80f61cc469779836923105ec84a4d726ac9c"
 
 [[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/tree/cluttered/blue_roundhead.json"
+hash = "a6fdca74c2dff3f1e44e799812d55b9df71bb9001a34b7642c4012f8406518ef"
+
+[[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/tree/cluttered/crabapple_sapling.json"
 hash = "43c8ff7dda2a7cb208732abadd8b8dc108eb10cfa04851ffe8546e61ca62c26e"
 
 [[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/tree/cluttered/fluorescent_maple_sapling.json"
 hash = "0c8728539da64e65542b695f2995521eb47c4df2eabc16b515c9d5222ec8842b"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/tree/cluttered/fly_agaric.json"
+hash = "f34f12246921fa8ccbbbdf052efecd49860063afc98e44cb2ef2dce874dd005e"
 
 [[files]]
 file = "kubejs/data/kubejs/loot_table/botanypots/tree/cluttered/poplar_sapling.json"
@@ -786,6 +946,26 @@ file = "kubejs/data/kubejs/loot_table/botanypots/tree/ratatouille_fried_delights
 hash = "9fc7f33e8ce1b4ffa750a3dc08ba50c9dec9e263aa282509db41958e3071107a"
 
 [[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/tree/wildscapes/cypress_sapling.json"
+hash = "46321ca5322c0bdd5b5800880a047b027b8a5a4ed0ea11f11940d4f5ebcf8700"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/tree/windswept/chestnut_sapling.json"
+hash = "6d1e0c5b9ad0fc441b04defe59bff9d6a1dfe30bd7dd7cc20a779f3e79078889"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/tree/windswept/flowering_acacia_sapling.json"
+hash = "14b9035a60ae580fbda84e944ef317108e242fd5c1199dee9425e40cdd0232a2"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/tree/windswept/holly_sapling.json"
+hash = "4607cc2be03061d082938e28a0a295e8e2b536d2d91937d006e639cf876f0362"
+
+[[files]]
+file = "kubejs/data/kubejs/loot_table/botanypots/tree/windswept/pine_sapling.json"
+hash = "3542bc1a45d2b6d29a24950ee6010aceabe696b335334e18c5b8284772814f38"
+
+[[files]]
 file = "kubejs/data/neoforge/data_maps/item/furnace_fuels.json"
 hash = "e09c36b052e2229f9bb47901fb2429f4afb32362917338c5e7c65fc487d6def4"
 
@@ -815,7 +995,7 @@ hash = "4ddf7421a155fe3eb4b666849253a2029052cd86bbacdeae6c35c20d9b4aeda9"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/farming/botanypots.js"
-hash = "0671cc11171827444bdafa27e10c3fa539848e19eabe42136e945568531e9714"
+hash = "06c28788df596518d405ce85cdbbb15bab3398cd5c15c02c77e62cbb5e130ec3"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/farming/plants.js"
@@ -879,7 +1059,7 @@ hash = "b32f5d9f7a8dd671c33bde1c4c62fd2a6559e9c6ab77e457f44b1424230d4fdd"
 
 [[files]]
 file = "kubejs/server_scripts/tags/items.js"
-hash = "370613fcffde45060e23780e99a6641b2824fa39aaa3e0ac85a9a87dcf6afbfb"
+hash = "62de0141d9a9ff55de1f33681790c0aa2a5d201551d133b7827a9ec4bd54d25b"
 
 [[files]]
 file = "kubejs/server_scripts/tooltips.js"
@@ -952,7 +1132,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "f07d8242b916990eb13228792d6aa7c2559b9661c754eb2a518a79864ccac503"
+hash = "77a64771394392c291b5eca89943972f3e9d42c0f66c01fc755d07c7a1bbc5cd"
 metafile = true
 
 [[files]]
@@ -1072,7 +1252,7 @@ metafile = true
 
 [[files]]
 file = "mods/building-wands.pw.toml"
-hash = "fe008cd168c72cf8d7bc1672a27d208f398daae621b8db54fb8a2c47a75e63ee"
+hash = "6b38ac18e6cfcb6d84119f1538d9ef0f58bffd695c6b3848f82e1cb2eff01f37"
 metafile = true
 
 [[files]]
@@ -1232,7 +1412,7 @@ metafile = true
 
 [[files]]
 file = "mods/crafting-recipes-for-create.pw.toml"
-hash = "4d50a0d112301450f14a9e41e1c3591e2a0213dd66d1eb47dfb61ba5823ed4a0"
+hash = "14c2604aaacc2df7bdb97ddef081bc37d859ebfbd04e8c698813c4c2200e4afa"
 metafile = true
 
 [[files]]
@@ -1486,7 +1666,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "50276a346ef873e29358c451a9d5cfc966c25b10ec8d9a39795c597aa5007549"
+hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
@@ -1531,12 +1711,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-stuff-additions.pw.toml"
-hash = "2244c6c580c41f432e02bc82a6f78af0b1777de42400d1e5b702208376c56c6f"
-metafile = true
-
-[[files]]
-file = "mods/create-stuff-n-additions-x-sable-aeronautics-compat.pw.toml"
-hash = "f14ab00e7678ba29914b0d1a45a9e200ced324886dc41f2a3f1001a7a80ae67d"
+hash = "2c28a5659c4087f347294560056d3cf81a92e0392d183316f8a0b5e058a8bde8"
 metafile = true
 
 [[files]]
@@ -1598,7 +1773,7 @@ metafile = true
 
 [[files]]
 file = "mods/createlazytick.pw.toml"
-hash = "938832f64cd334a8840b3f88c28640d53ca52a20ff828a6c255ad2e995ecc490"
+hash = "c8405b6b9ede390425944aa7d8a3fc6e284729518f4407ee00bc19067d2a4308"
 metafile = true
 
 [[files]]
@@ -1608,7 +1783,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "16d93c68a816d518f37de50ead67d7b9731b0ec8d4f83e4b26dc56f0af97f3b4"
+hash = "1eb81b032d31a3e8985cff247e8318dce7993883c32f6f2a37fe0011e16f4105"
 metafile = true
 
 [[files]]
@@ -1688,7 +1863,7 @@ metafile = true
 
 [[files]]
 file = "mods/dragonlib.pw.toml"
-hash = "2457cd418092e602c040441a24651ce013b316659ea89ce4934e1dc79df620a1"
+hash = "540a2bd156c2bc684915b3b58859ab90fa73233449fa39fb8f051055b6ed4757"
 metafile = true
 
 [[files]]
@@ -1743,7 +1918,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi-create-schematics.pw.toml"
-hash = "e0da63d5ba6b0649e29325584dd15046070f7b5b251f41fc7e33ce85be240f8f"
+hash = "842894b2e843f1f66f0c5060c7a9d8a1bfdad7ec8f45517715c8fc93cb99b28d"
 metafile = true
 
 [[files]]
@@ -1898,7 +2073,7 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
-hash = "222486a7dc5c6f8443d1520f36d6da41e74bfa191263c5188c4db7a999043bc8"
+hash = "c9cc02fd0b4808964c9b04f5888bd18da03e8ea2523ac0b0eb30124c0075fdde"
 metafile = true
 
 [[files]]
@@ -1953,7 +2128,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "90c779c96cbee752edc819258caaa6912d8decaff4befc66a0ec170b24a3fdd1"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
@@ -2103,7 +2278,7 @@ metafile = true
 
 [[files]]
 file = "mods/kobolds.pw.toml"
-hash = "87b79f13a496fa264918614845054c17a6df100d5cf9c49c1329f51e87d6d02f"
+hash = "0700812dd57b9450a94bce885ffb46d4e40dd75a55bde112f9335fa3feebec5e"
 metafile = true
 
 [[files]]
@@ -2248,7 +2423,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
+hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
 metafile = true
 
 [[files]]
@@ -2628,7 +2803,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "11ea098fd701ae78b5c0ad2a3059bad1cf301ec70599ac3b34837c88582360f4"
+hash = "9c6bae172957853bb0dbb94e45ddb1012f1571fe03581bce91bbdf6631414c19"
 metafile = true
 
 [[files]]
@@ -2653,7 +2828,7 @@ metafile = true
 
 [[files]]
 file = "mods/starcatcher.pw.toml"
-hash = "4e5d0aaa6f9dee74886f345cf81ece00adbf8a4598644b99f73ca15537c2a8ac"
+hash = "58db4f5a7dbd0fe4f9b4a4ee8263b5548cb113bea8918798c6b42ee9da1a6a92"
 metafile = true
 
 [[files]]
@@ -2713,7 +2888,7 @@ metafile = true
 
 [[files]]
 file = "mods/the-bumblezone.pw.toml"
-hash = "570a14742f05ffcecfa187c28f91aaefd4f0aa3e30c27e90cbc31d7e5dae1ee7"
+hash = "4035465bf59f3f412efc649487c5d0021796b2e801788a701df24bdc100fb660"
 metafile = true
 
 [[files]]
@@ -2783,7 +2958,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "ca0b0a3fd570a7aeb5b8d3d0d1d4e704de2bded2d692bb1702f8c8c03aa612ab"
+hash = "dd13669d249e3618292a99bb93ca6d2e8b8302d1d2ff8e3e23645e367837821a"
 metafile = true
 
 [[files]]

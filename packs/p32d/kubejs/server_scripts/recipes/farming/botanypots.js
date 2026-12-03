@@ -31,6 +31,16 @@ const SAPLINGS = [
   ["netherdescent:embur_wart", NETHER], // grows Embur Pedu
 
   ["ratatouille_fried_delights:cola_sapling"],
+
+  ["windswept:chestnut_sapling"],
+  ["windswept:holly_sapling"],
+  ["windswept:pine_sapling"],
+  ["windswept:flowering_acacia_sapling"],
+  ["wildscapes:cypress_sapling"],
+
+  // Mushroom "saplings"; grow Cluttered's giant mushroom trees.
+  ["cluttered:fly_agaric"],
+  ["cluttered:blue_roundhead"],
 ];
 
 // [block, output item, seed item (when not the block's own item)]
@@ -206,6 +216,9 @@ const PLANTS = [
   ["netherexp:warped_sporeshroom", "netherexp:warped_sporeshroom"],
   ["netherexp:nether_wart_beard", "netherexp:nether_wart_beard"],
   ["netherexp:warped_wart_beard", "netherexp:warped_wart_beard"],
+  ["netherexp:dry_siltmarram", "netherexp:dry_siltmarram"],
+  ["netherexp:damp_siltmarram", "netherexp:damp_siltmarram"],
+  ["netherexp:moist_siltmarram", "netherexp:moist_siltmarram"],
 
   // Galosphere
   ["galosphere:lichen_cordyceps", "galosphere:lichen_cordyceps"],
@@ -218,6 +231,10 @@ const PLANTS = [
   ["unusualend:endstone_sprouts", "unusualend:endstone_sprouts"],
   ["unusualend:warped_sprouts", "unusualend:warped_sprouts"],
   [
+    "unusualend:warped_endstone_sprouts",
+    "unusualend:warped_endstone_sprouts",
+  ],
+  [
     "unusualend:gloopilon_stem",
     "unusualend:gloopilon_slice",
     "unusualend:gloopilon_seeds",
@@ -229,6 +246,7 @@ const PLANTS = [
   ["unusualend:small_warped_squash", "unusualend:warped_squash_wedge"],
   ["unusualend:purpur_grass", "unusualend:purpur_grass"],
   ["quark:chorus_weeds", "quark:chorus_weeds"],
+  ["quark:chorus_twist", "quark:chorus_twist"],
 
   // YUNG's Cave Biomes
   ["yungscavebiomes:frost_lily", "yungscavebiomes:frost_lily"],
@@ -241,6 +259,48 @@ const PLANTS = [
   ["biomeswevegone:spirit_roots", "biomeswevegone:spirit_roots"],
   ["cluttered:willow_vines", "cluttered:willow_vines"],
   ["cluttered:small_bush", "cluttered:small_bush"],
+
+  // Windswept
+  ["windswept:bluebells", "windswept:bluebells"],
+  ["windswept:red_rose", "windswept:red_rose"],
+  ["windswept:blue_rose", "windswept:blue_rose"],
+  ["windswept:white_rose", "windswept:white_rose"],
+  ["windswept:yellow_rose", "windswept:yellow_rose"],
+  ["windswept:red_rose_bush", "windswept:red_rose_bush"],
+  ["windswept:blue_rose_bush", "windswept:blue_rose_bush"],
+  ["windswept:white_rose_bush", "windswept:white_rose_bush"],
+  ["windswept:yellow_rose_bush", "windswept:yellow_rose_bush"],
+  ["windswept:foxglove", "windswept:foxglove"],
+  ["windswept:lavender", "windswept:lavender"],
+  ["windswept:lions_tail", "windswept:lions_tail"],
+  ["windswept:lupine", "windswept:lupine"],
+  ["windswept:mimosa", "windswept:mimosa"],
+  ["windswept:moss_campion", "windswept:moss_campion"],
+  ["windswept:nightshade", "windswept:nightshade"],
+  ["windswept:yellow_petals", "windswept:yellow_petals"],
+  ["windswept:mossy_sprouts", "windswept:mossy_sprouts"],
+  ["windswept:dry_mossy_sprouts", "windswept:dry_mossy_sprouts"],
+  ["windswept:gelisol_grass", "windswept:gelisol_grass"],
+  ["windswept:brittlebush", "windswept:brittlebush"],
+  ["windswept:larkspur", "windswept:larkspur"],
+  ["windswept:verbena", "windswept:verbena"],
+  ["windswept:desert_lily", "windswept:desert_lily"],
+  ["windswept:sandy_sprouts", "windswept:sandy_sprouts"],
+  ["windswept:snowdrop", "windswept:snowdrop"],
+  ["windswept:snowy_sprouts", "windswept:snowy_sprouts"],
+  ["windswept:wild_ginger", "windswept:ginger_root"],
+  ["windswept:ginger", "windswept:ginger_root", "windswept:ginger_root"],
+  [
+    "windswept:wild_berry_bush",
+    "windswept:wild_berries",
+    "windswept:wild_berries",
+  ],
+
+  // Wildscapes
+  ["wildscapes:duckweed", "wildscapes:duckweed"],
+  ["wildscapes:luminous_mushroom", "wildscapes:luminous_mushroom"],
+  ["wildscapes:rushes", "wildscapes:rushes"],
+  ["wildscapes:short_rushes", "wildscapes:short_rushes"],
 ];
 
 // Soil overrides for PLANTS (everything else grows on dirt).
@@ -250,6 +310,17 @@ const SOUL_SAND = { tag: "botanypots:soil/soul_sand" };
 const SAND = { tag: "botanypots:soil/sand" };
 const SNOW = { tag: "botanypots:soil/snow" };
 const LICHEN_MOSS = { item: "galosphere:lichen_moss" };
+const WATER = { tag: "botanypots:soil/water" };
+// Sand, terracotta or dirt, same as dead bushes.
+const DESERT = {
+  type: "bookshelf:block_tag",
+  tag: "minecraft:dead_bush_may_place_on",
+};
+// Snow or dirt.
+const SNOWY = {
+  type: "bookshelf:either",
+  ingredients: [SNOW, { tag: "botanypots:soil/dirt" }],
+};
 const PLANT_SOILS = {
   // The End
   "unusualend:chorus_fungus": END_STONE,
@@ -268,6 +339,8 @@ const PLANT_SOILS = {
   "unusualend:small_warped_squash": END_STONE,
   "unusualend:purpur_grass": END_STONE,
   "quark:chorus_weeds": END_STONE,
+  "quark:chorus_twist": END_STONE,
+  "unusualend:warped_endstone_sprouts": END_STONE,
   "endersdelight:amberveil_mushroom": END_STONE,
   "endersdelight:chorusflame_bush": END_STONE,
   "endersdelight:ethereal_saffron_bush": END_STONE,
@@ -279,6 +352,15 @@ const PLANT_SOILS = {
   "yungscavebiomes:frost_lily": SNOW,
   "yungscavebiomes:prickly_peach_cactus": SAND,
   "yungscavebiomes:prickly_vines": SAND,
+  "windswept:brittlebush": DESERT,
+  "windswept:larkspur": DESERT,
+  "windswept:verbena": DESERT,
+  "windswept:desert_lily": DESERT,
+  "windswept:sandy_sprouts": DESERT,
+  "windswept:snowdrop": SNOWY,
+  "windswept:snowy_sprouts": SNOWY,
+  "windswept:wild_berry_bush": SNOWY,
+  "wildscapes:duckweed": WATER,
   // The Nether
   "mynethersdelight:powdery_cannon": SOUL_SAND,
   "mynethersdelight:crimson_fungus_colony": NETHER,
@@ -294,6 +376,9 @@ const PLANT_SOILS = {
   "netherexp:warped_sporeshroom": NETHER,
   "netherexp:nether_wart_beard": NETHER,
   "netherexp:warped_wart_beard": NETHER,
+  "netherexp:dry_siltmarram": SAND,
+  "netherexp:damp_siltmarram": SAND,
+  "netherexp:moist_siltmarram": SAND,
   // The Nether
   "biomeswevegone:soul_fruit": NETHERRACK, // Wailing Garth
   "netherdescent:arisian_blossom": NETHERRACK,
@@ -327,6 +412,9 @@ const PLANT_SOILS = {
 // Extra blocks usable as pot soil.
 const SOILS = [
   "galosphere:lichen_moss",
+  "windswept:gelisol",
+  "windswept:dry_moss_block",
+  "netherdescent:blue_netherrack",
   "netherdescent:embur_nylium",
   "netherdescent:sythian_nylium",
   "netherdescent:wailing_nylium",

@@ -116,6 +116,11 @@ ServerEvents.tags("item", (event) => {
 
   // --- Botany pots ---
   event.add("botanypots:soil/nether", "netherdescent:blue_netherrack");
+  event.add(
+    "botanypots:soil/dirt",
+    "windswept:gelisol",
+    "windswept:dry_moss_block",
+  );
 
   // --- Buckets missing from c:buckets ---
   event.add(
