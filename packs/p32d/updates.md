@@ -1,5 +1,11 @@
 # Update Changelogs
 
+## Update v3.2.9b
+
+- Many misc mod updates
+- Config minor config adjustments
+- Added recipe for normal minecraft bell inline with other create bell recipes
+
 ## Update v3.2.9a
 
 > Updates and Botany Pot support for recently added mods

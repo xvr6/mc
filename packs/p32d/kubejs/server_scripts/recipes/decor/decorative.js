@@ -109,4 +109,9 @@ ServerEvents.recipes((event) => {
   // Supplementaries "sus crafting" (sand + any item, e.g. paper -> suspicious sand).
   // Its only listed ingredient is sand, so it has to be removed by id.
   event.remove({ id: "supplementaries:sus_sand" });
+
+  event.shaped("minecraft:bell", ["F", "P", " "], {
+    F: "#c:fences",
+    P: "create:golden_sheet",
+  });
 });

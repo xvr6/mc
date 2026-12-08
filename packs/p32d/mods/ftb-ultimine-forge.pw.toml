@@ -1,13 +1,13 @@
 name = "FTB Ultimine (NeoForge)"
-filename = "ftb-ultimine-neoforge-2101.1.15.jar"
+filename = "ftb-ultimine-neoforge-2101.1.16.jar"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "5938cf3f58b210769539de86e97769f84fe72d60eec6a6d13ecf9d26da5d24c9863c98b70ae688eea9433aef52d0226fd2c9b6f5196012a3a2cba0792e6e3985"
+hash = "26e8433832f099c41556961960cb7413552c014d79adb3edb5c890b21107104ceb61efc8a4593f615141cff3a7d723a7613a1396adfe55f8b71493cd1d13ae67"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8231400
+file-id = 10133110
 project-id = 386134

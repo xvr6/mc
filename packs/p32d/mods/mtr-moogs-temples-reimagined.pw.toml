@@ -1,13 +1,13 @@
 name = "MTR - Moog's Temples Reimagined"
-filename = "MoogsTemplesReimagined-universal-1.21-2.0.4.jar"
+filename = "MoogsTemplesReimagined-universal-1.21-2.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/UNanzCXS/versions/RvfqP9Zb/MoogsTemplesReimagined-universal-1.21-2.0.4.jar"
+url = "https://cdn.modrinth.com/data/UNanzCXS/versions/InQZIwXV/MoogsTemplesReimagined-universal-1.21-2.1.0.jar"
 hash-format = "sha512"
-hash = "f458e48119f6d716548e95b96b1249406e53547eaa1b6ab9ec3f3e6899a60323450fae29809fea52446911ac2a74de197736f869ab76a8b24b5fbb824e9a8171"
+hash = "64962b72e0babf4ab6a21af0608769c0e0d458cc82ced42eac913548b737ea4c10705729a613143a12100ea79a3be7b39889f0e1648883cec3349b17678e46b5"
 
 [update]
 [update.modrinth]
 mod-id = "UNanzCXS"
-version = "RvfqP9Zb"
+version = "InQZIwXV"

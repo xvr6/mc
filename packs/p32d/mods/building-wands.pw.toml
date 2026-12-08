@@ -1,13 +1,13 @@
 name = "Building Wands"
-filename = "BuildingWands_3.3.2_release_neoforge_1.21.1.jar"
+filename = "BuildingWands_3.3.4_release_neoforge_1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XkisZUfp/versions/3D1Xbcoo/BuildingWands_3.3.2_release_neoforge_1.21.1.jar"
+url = "https://cdn.modrinth.com/data/XkisZUfp/versions/kk4q56y0/BuildingWands_3.3.4_release_neoforge_1.21.1.jar"
 hash-format = "sha512"
-hash = "305d164609228ed7e8126ae8c980c5f5778c7c327b58048e11b1f462540396ef4daa73d4c19b06c0cf52eed4ba207b4fbcf631253a8cac9c5da03921ab40450c"
+hash = "d56158140ee752d82152491f4b22f6985dcd27b8f74a9a9e764d1d977fbf407fce98eecd312ed501b1ad4c2b7a9d523f75eb7050a4ea0b64a6b50eb418cf52c7"
 
 [update]
 [update.modrinth]
 mod-id = "XkisZUfp"
-version = "3D1Xbcoo"
+version = "kk4q56y0"
