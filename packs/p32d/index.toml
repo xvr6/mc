@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/advancedweather-common.json"
+hash = "562f793b4e6dbde1e7621cd698fdfafc82d22771aae7605b127e4e6e5e45910f"
+
+[[files]]
 file = "config/badoptimizations.txt"
 hash = "d273f24671ad7986218c500917bad0d1fe7d8bfdb9f7f9cb12b6ace6c0ec4c02"
 
@@ -31,10 +35,6 @@ hash = "20afe83129b222346399b32488a5ee19b4922f3d622744bb8a27bcf42ada2a3e"
 [[files]]
 file = "config/createpropulsion-common.toml"
 hash = "721b8eaa5a038a356191061d37c6b8f1a7013f37d45ad360aa89e1a39c7f4790"
-
-[[files]]
-file = "config/createskys-client.toml"
-hash = "5ab5e5dd85cda047bf2b98c075a128b459a3ae9e13e27a8c684dc201b886dde7"
 
 [[files]]
 file = "config/createskys-server.toml"
@@ -162,11 +162,15 @@ hash = "1f300c304361a6fbc46ab9a7c3c75eef3a8badc828e7267a0491c647035cbe46"
 
 [[files]]
 file = "config/yosbr/config/DistantHorizons.toml"
-hash = "731cd59a3780bfc5e500bbb788d3e933b11dea59fd39ad1f7e7d201517593fe7"
+hash = "4c81180c1088633c418ce4bf1282bc362a2d7c78765f9415059414c090edb3f5"
 
 [[files]]
 file = "config/yosbr/config/accessories.json5"
 hash = "4374e93338f947dc9e4e12818877c28ab4994c9420d5462edf2da31d6c0c25af"
+
+[[files]]
+file = "config/yosbr/config/advancedweather.json"
+hash = "cabec68c1b27e9d572bbaf1c1e40a5d5a30de78e9666c2ef6c1ad92286308b69"
 
 [[files]]
 file = "config/yosbr/config/chloride-client.toml"
@@ -197,12 +201,16 @@ file = "config/yosbr/config/xaero/minimap/client.cfg"
 hash = "80c77d2c2882d29b5ae19be7588b19fd6e9ef6ef1a9b66feda121bde76943263"
 
 [[files]]
+file = "config/yosbr/config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
 file = "config/yosbr/config/xaero/minimap/profiles/default.cfg"
 hash = "f8f52ba5945df35b62becf770d7f0932603f8a65dc69a456c763d1ff8181aa57"
 
 [[files]]
 file = "config/yosbr/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
-hash = "e9434bf660bd7dd68f4e3e62f92487cf33363a9a6725d714acba77c2a9e6b53b"
+hash = "54f30ff79d9dc553982e810ad9e55e6cce9c6abbc209737f739d393d92161ac4"
 
 [[files]]
 file = "config/yosbr/config/xaero/world-map/client.cfg"
@@ -210,7 +218,7 @@ hash = "5becce9b6f4a7c83c4ffd6568562b81f613f14b9ea0455981478e42eb1aef1f5"
 
 [[files]]
 file = "config/yosbr/options.txt"
-hash = "017d6d4938792ede2f5d25424bd4abec7e2ce2a74d57030019d6368bb3dd564f"
+hash = "25ee6354a8f386b229beaf8c087a6fdd278c18dfd478a9aab60f3f96bde525b7"
 
 [[files]]
 file = "config/yosbr/shaderpacks/ComplementaryUnbound_r5.10.1 + EuphoriaPatches_1.11.7.txt"
@@ -1109,6 +1117,11 @@ hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
 metafile = true
 
 [[files]]
+file = "mods/advanced-weather.pw.toml"
+hash = "9649ec6e0a96dc908c6a8b79878d62dad6c53109cf71636aa31a9a7aa066dbc4"
+metafile = true
+
+[[files]]
 file = "mods/advancedperipherals.pw.toml"
 hash = "73576662287c48ef64866be14445a6e8b52829a1da6e65800d0917f813206220"
 metafile = true
@@ -1165,6 +1178,11 @@ metafile = true
 [[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
+metafile = true
+
+[[files]]
+file = "mods/atmospherics.pw.toml"
+hash = "b1f360c8f792d20d3d3e954d02efe832c6a1e4fc5a6fe8887e745db38bd37b7a"
 metafile = true
 
 [[files]]
@@ -1229,7 +1247,7 @@ metafile = true
 
 [[files]]
 file = "mods/blueprint.pw.toml"
-hash = "e3f767a62b5b4985d712d682917aad466b2dc5eacfbd9e4151194eb68be304f9"
+hash = "eb1c47f5af94f9efefcd0afa1603482bab9212903620cc9128e2df9725ec96c2"
 metafile = true
 
 [[files]]
@@ -1239,7 +1257,7 @@ metafile = true
 
 [[files]]
 file = "mods/botania-revived.pw.toml"
-hash = "e71d7e50df6e10d7abdc5567a33d3aef19cd51df46bd0535dce07f89796a1784"
+hash = "ad4dc54c81444c9fc7bd4ede5c27451164b5bcd9912b5f71231ca7c4f4483313"
 metafile = true
 
 [[files]]
@@ -1319,17 +1337,17 @@ metafile = true
 
 [[files]]
 file = "mods/chloride.pw.toml"
-hash = "7c6608999576afcda46f129ceac228491afccaa975d389cffb62a9930d1ed6de"
+hash = "1b9f25631e0a4b2e7f4abdd9d68ed4881373d608796e6797d58223c705a30b38"
 metafile = true
 
 [[files]]
 file = "mods/clayworks.pw.toml"
-hash = "171914c4eb938f32813bc9449ca5dc90210b33b5b389b4c9f2d718b4e34df2f1"
+hash = "b24e888c800d9124881ee840fba35db76a7cb08123bd17e6304b2bcc6ad61574"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
@@ -1349,7 +1367,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "d7e6ba08f546f1af45a43ccd5daa37a7c80313713fe6157018e9820813175b54"
+hash = "102eb2e76dba1707953037c4285f796500b374dc550cdedd64d5125c7db146f6"
 metafile = true
 
 [[files]]
@@ -1692,6 +1710,11 @@ hash = "7b93c5bccdde48fd52022ea2fa1dc9e3d08de2864e0744a4f3bcda17e6c0de8e"
 metafile = true
 
 [[files]]
+file = "mods/create-rancher.pw.toml"
+hash = "e5120dc25ef88923b6c53cf3af3e28005ba0dbe0667673cdf5d517811a34462e"
+metafile = true
+
+[[files]]
 file = "mods/create-ratatouille-fried-delights.pw.toml"
 hash = "7e6b7ec7f706d478dbd06e315b8add569a1f78e956afe5422715d784f375371c"
 metafile = true
@@ -1699,11 +1722,6 @@ metafile = true
 [[files]]
 file = "mods/create-ratatouille.pw.toml"
 hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
-metafile = true
-
-[[files]]
-file = "mods/create-sky.pw.toml"
-hash = "d16e8abf54b632d1a212ba09ed82dc88e64f7d7a8a07057bcfb41734b32db704"
 metafile = true
 
 [[files]]
@@ -1855,7 +1873,7 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "34b3af722dd1ed5dacf099d3dcd837b266e4b20340e96a5b430dab19dd15593a"
+hash = "c8832663ea24d821d5438e6c7aac7ed9042ba8eb0c469c885b56a5eba13eec7b"
 metafile = true
 
 [[files]]
@@ -2020,7 +2038,7 @@ metafile = true
 
 [[files]]
 file = "mods/extreme_sound_muffler.pw.toml"
-hash = "aa475ed83efdf465c37c196a52c41ac18164fe211877331726e56091820707c9"
+hash = "e3686838ba5fd6d1994886a141b9b9d0a24f095d5de1929ffb872c3cf98ad34c"
 metafile = true
 
 [[files]]
@@ -2041,11 +2059,6 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
-metafile = true
-
-[[files]]
-file = "mods/figura.pw.toml"
-hash = "28fc33b6482d77905a8ce8c27a822e388db8e3cd4fe03280d6dc4a236ee1b33b"
 metafile = true
 
 [[files]]
@@ -2085,7 +2098,7 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
-hash = "9832aac0a9b0065c7b857237b4a8692e6e1b114630bf296cec3830c117b2f21c"
+hash = "56dc5a470c378e906e126568494edc9e8f37174404af0714be0264c825dce330"
 metafile = true
 
 [[files]]
@@ -2120,7 +2133,7 @@ metafile = true
 
 [[files]]
 file = "mods/fwa.pw.toml"
-hash = "c846c4ab5ac38d3c39be3019939199b3ac48962fcad181ff4747db39c9c85d40"
+hash = "4d3b963104022a69c429a46f28a3442b12bda283bd35919fb7de6c05fa7c4979"
 metafile = true
 
 [[files]]
@@ -2225,7 +2238,7 @@ metafile = true
 
 [[files]]
 file = "mods/inventory-particles.pw.toml"
-hash = "6af5f024c30d3f56ad77eff7fedbb105e7c362a274c29e1c270ef2ab961bb4dd"
+hash = "90f3f2f2e7b85277aee8f3f2eddcdae5a53b7f0c8a1a4bd01e7f26dd521a31d0"
 metafile = true
 
 [[files]]
@@ -2245,7 +2258,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "7f25695df1321ec75f3a40eaf14436d622de5e26cb6671ec4ff3e89a9166dde7"
+hash = "836f33e7196a126528fbf573b1154f2fda37873fe0469f37fa882059502dd232"
 metafile = true
 
 [[files]]
@@ -2380,12 +2393,12 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
+hash = "a09eb54213f40143d6620fdbac4268c6b03d0863f5a6b7e2d794dc52e86de9f8"
 metafile = true
 
 [[files]]
 file = "mods/midnightlib.pw.toml"
-hash = "f7198ef16f4eefbe80ffd1d8ac7c2d323da4e68faf916a8b4b9c3e40f0913b80"
+hash = "2f41a9e7ec737f03e34a668a435123bc0fe0e9007a334241678bb447895b1f43"
 metafile = true
 
 [[files]]
@@ -2435,7 +2448,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "40ea8f866fbe03a1332a2afc05aab3a4ccbe9c818c18b7f563b23ad82b7b23ad"
+hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
@@ -2460,7 +2473,7 @@ metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "c506e7a16ffc749d6fae561aca120ab6e637de15a0242cde93f535d00d015692"
+hash = "d09c1a37ecf0a955d923d2b635bb57e8ef08fa3239ef89a0ad32a57f8aa2768f"
 metafile = true
 
 [[files]]
@@ -2505,7 +2518,7 @@ metafile = true
 
 [[files]]
 file = "mods/nether-descent.pw.toml"
-hash = "79a2b26a2d79eac46753d4166406739e1a514845f40a40e6b53981192226252f"
+hash = "e77c96125f87649fcc632b68bf8098faf4ae2480c8c75c8cf9d86f8ccdc2c6b9"
 metafile = true
 
 [[files]]
@@ -2570,7 +2583,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "3d5bc6b72f8340d2aae0740a65bd57fb31c9e4114ecdb099a447e4b616ccd17a"
+hash = "558c6f05b97e102842aa61d1306dadc1514870205fead42efaa670c6120038c1"
 metafile = true
 
 [[files]]
@@ -2681,11 +2694,6 @@ metafile = true
 [[files]]
 file = "mods/rch-supplementaries-compat.pw.toml"
 hash = "3002b40192bd47e8a36d8d3429f56a19ba27098e532804baacd9c4c5197aa476"
-metafile = true
-
-[[files]]
-file = "mods/reeses-sodium-options.pw.toml"
-hash = "195f7b3fc29f010350348c0a89166fff363880e93cb3a0fa5873ef7fce7b5faf"
 metafile = true
 
 [[files]]
@@ -2880,7 +2888,7 @@ metafile = true
 
 [[files]]
 file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "93a4de9315a4bd5f342b66269db83901a24be69371c0a745bb9234726113cb3f"
+hash = "82f1baf56347ea529f44fecc494d7814be75673e2fe140e27b9bbde7a8181a16"
 metafile = true
 
 [[files]]
@@ -2911,11 +2919,6 @@ metafile = true
 [[files]]
 file = "mods/tlib.pw.toml"
 hash = "1f504618f369b7e151045c08a46339f4afa912de4288f895df210e3a77076744"
-metafile = true
-
-[[files]]
-file = "mods/toast-control.pw.toml"
-hash = "6ad4d5fdecd5a684ffc860e26f6a7efa918f7c4def42163174023531d3b6e643"
 metafile = true
 
 [[files]]
@@ -2970,7 +2973,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "be12c33e62c21f92406f85f7d95bb6c200e8e6feb59774a906a1637a1c72bce5"
+hash = "459e463fff8d14e1cb32b1e53b337408165ebf7a98be457f708d7ea3efb3a60b"
 metafile = true
 
 [[files]]

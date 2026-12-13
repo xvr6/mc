@@ -1,29 +1,28 @@
 # Update Changelogs
 
-## Update v3.2.9c
+## Update v3.2.10
 
-- More mod updates
-- removal of dark mode resource pack, not needed with Dark Mode Everywhere
-- Default config for Chloride now disables coordinate overlay
+> Squashes the previous lettered v3.2.9a–c updates + more
 
-## Update v3.2.9b
+## Mod Changes
 
-- Many misc mod updates
-- Config minor config adjustments
-- Added recipe for normal minecraft bell inline with other create bell recipes
-
-## Update v3.2.9a
-
-> Updates and Botany Pot support for recently added mods
-
-### Mod Changes
-
+- Added [Create Rancher](https://www.curseforge.com/minecraft/mc-mods/create-rancher)
+  - Good [14min long showcase video](https://www.youtube.com/watch?v=ZJaaMmpS2NE)
+- Switch of weather mod to [Advanced Weather](https://modrinth.com/mod/advanced-weather)
+  - Pairs nicely with new optional mod [Atmospherics](https://modrinth.com/mod/atmospherics)
 - Major update to [Starcatcher](https://modrinth.com/mod/starcatcher/version/4.0-NEOFORGE-1.21.1)
 - Debug update to Create Stuff 'N Additions; removal of mod that was no longer
   needed to eradicate these bugs
 - Many other minor updates
+- Default config adjustments
 
-### New Botany Pot Inputs
+### Recipes
+
+- Added recipe for normal minecraft bell
+
+#### Botany Pots
+
+New Inputs (by mod):
 
 - Windswept
   - Chestnut, Holly, Pine, and Flowering acacia saplings
@@ -43,7 +42,7 @@
   - Dry, Damp, and Moist siltmarram (sand)
   - Chorus twist, Warped endstone sprouts (end stone)
 
-### New Botany Pot Soils
+New Soils:
 
 - Gelisol
 - Dry moss block
