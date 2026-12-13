@@ -1,16 +1,16 @@
 name = "Sound Physics Perfected"
-filename = "sound_physics_perfected-1.17.5+1.21.1-neoforge.jar"
+filename = "sound_physics_perfected-1.18.0+1.21.1-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/KS6Hbu9Z/versions/ueESmGKc/sound_physics_perfected-1.17.5%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/KS6Hbu9Z/versions/ut1DIzoz/sound_physics_perfected-1.18.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "e0817814578e803f5b461ca0f889e8d2ddcd5b889774047187427d072dc72395081af4404e20e3b5632908b919561890ca259b2a45425fdf29434efb294b88c2"
+hash = "20b8435d2f094dd369e3e369b5aaf6d2ece4328e798f0f5c091de1ea62987a8ff4f40738b594fd39e31f123a5c0693cce0d32f65ffbe6ca2e5df69dbf33025b1"
 
 [update]
 [update.modrinth]
 mod-id = "KS6Hbu9Z"
-version = "ueESmGKc"
+version = "ut1DIzoz"
 
 [option]
 optional = true

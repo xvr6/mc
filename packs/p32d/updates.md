@@ -1,5 +1,11 @@
 # Update Changelogs
 
+## Update v3.2.9c
+
+- More mod updates
+- removal of dark mode resource pack, not needed with Dark Mode Everywhere
+- Default config for Chloride now disables coordinate overlay
+
 ## Update v3.2.9b
 
 - Many misc mod updates

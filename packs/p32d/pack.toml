@@ -1,12 +1,12 @@
 name = "New Poinky 3D XS"
 author = "xvr6"
-version = "3.2.9b"
+version = "3.2.9c"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ee997f709c2d176a647462985f2ffb697f2e9261fab116c1d01917529c26a54d"
+hash = "1b3941f20f57e97a2aafafe7c2d8f0654814fbeef120930c65283cf4456ffb7a"
 
 [versions]
 minecraft = "1.21.1"

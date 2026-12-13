@@ -1,13 +1,13 @@
 name = "Chloride (Embeddium++/Sodium++)"
-filename = "chloride-NEOFORGE-mc1.21.1-v2.0.1.jar"
+filename = "chloride-NEOFORGE-mc1.21.1-v2.0.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yD9qW65f/versions/2VPCyYgU/chloride-NEOFORGE-mc1.21.1-v2.0.1.jar"
+url = "https://cdn.modrinth.com/data/yD9qW65f/versions/riILvsn8/chloride-NEOFORGE-mc1.21.1-v2.0.2.jar"
 hash-format = "sha512"
-hash = "0ac8c463f664d392a23a13153ab2f0f0a83b7c9b8abce50d4390309c653ce18dabaf290514110aedcd855e8b5ad86cd9ffdaaa59bddd97f4fb149c101f7e73fb"
+hash = "a29b2b0ee1a513e38af1dc03f87d72474eb3114a2bf2b8a4f3822189c0ee53adedcda0dbf80a67409cca743fbc448f205874bf6a02414adf726e51715bb771f3"
 
 [update]
 [update.modrinth]
 mod-id = "yD9qW65f"
-version = "2VPCyYgU"
+version = "riILvsn8"
