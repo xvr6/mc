@@ -1,13 +1,22 @@
 # Update Changelogs
 
+## Update v3.2.10a
+
+Added [Create Rancher](https://www.curseforge.com/minecraft/mc-mods/create-rancher)
+
+- Good [14min long showcase video](https://www.youtube.com/watch?v=ZJaaMmpS2NE)
+- Modifications done for this pack:
+  - Joists added as semaphore poles
+  - Tannin crafting is now tag based
+  - Tannic powder extraction is now done with boil stone
+  - while not an adjustment to rancher, removed fishing net from integrated farming as rancher adds a better one
+
 ## Update v3.2.10
 
 > Squashes the previous lettered v3.2.9a–c updates + more
 
 ## Mod Changes
 
-- Added [Create Rancher](https://www.curseforge.com/minecraft/mc-mods/create-rancher)
-  - Good [14min long showcase video](https://www.youtube.com/watch?v=ZJaaMmpS2NE)
 - Switch of weather mod to [Advanced Weather](https://modrinth.com/mod/advanced-weather)
   - Pairs nicely with new optional mod [Atmospherics](https://modrinth.com/mod/atmospherics)
 - Major update to [Starcatcher](https://modrinth.com/mod/starcatcher/version/4.0-NEOFORGE-1.21.1)

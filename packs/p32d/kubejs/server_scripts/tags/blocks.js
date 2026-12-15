@@ -8,6 +8,7 @@ ServerEvents.tags("block", (event) => {
     "electroenergetics:concrete_pole",
     "create_train_parts:pole",
     "create_train_parts:crossing",
+    "#createrancher:joists",
   );
 
   // --- Bits 'n' Bobs cogwheel chains: exclude Petrol's Parts assemblages ---

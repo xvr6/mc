@@ -114,7 +114,7 @@ hash = "a76af623306744d0b4a22ec753d940040f0d0fe39ba59da68bcfd04816303072"
 
 [[files]]
 file = "config/petrolsparts-common.toml"
-hash = "cbdec719d97a9409db321ada07c5d252a7948e3bb9220a182abf95ea6c174052"
+hash = "c9a937f2db65b2fa5ea6860758992e312bb3ee006cd0f0707dfadf75148dc538"
 
 [[files]]
 file = "config/quark-common.toml"
@@ -1022,6 +1022,10 @@ file = "kubejs/server_scripts/recipes/farming/plants.js"
 hash = "e6cf72149c0f03218a87ce3661bbe038bcb8445eba2663c273bd20705e24958d"
 
 [[files]]
+file = "kubejs/server_scripts/recipes/farming/ranching.js"
+hash = "f6fa408413e13208178916b4d5f21f8847569321ccbd5eb5acad8021d4a83017"
+
+[[files]]
 file = "kubejs/server_scripts/recipes/farming/seed_bags.js"
 hash = "fede813f679cde3dd6906f7d3881fa6a7b75c22d580cad15ff7048fa0183b0ab"
 
@@ -1075,11 +1079,11 @@ hash = "1875f9b628d2f72672dae9f6149d56bc28cbb7e2af2b95046e55503e89135993"
 
 [[files]]
 file = "kubejs/server_scripts/tags/blocks.js"
-hash = "b32f5d9f7a8dd671c33bde1c4c62fd2a6559e9c6ab77e457f44b1424230d4fdd"
+hash = "c83cd1d4b2dbb5d6f54cac4a43183683b8bb8ce2f3a1a18d85cd9cfda497e790"
 
 [[files]]
 file = "kubejs/server_scripts/tags/items.js"
-hash = "62de0141d9a9ff55de1f33681790c0aa2a5d201551d133b7827a9ec4bd54d25b"
+hash = "6881fe13a5b6fe70c25a9e68f70bb56c83135e647fab70b5ac48d8e89e4be9e8"
 
 [[files]]
 file = "kubejs/server_scripts/tooltips.js"

@@ -62,7 +62,7 @@ ServerEvents.tags("item", (event) => {
     "createaddition:zinc_sheet",
     "createcasing:zinc_sheet",
     "createcasing:andesite_sheet",
-    "createdeco:industurial_iron_sheet",
+    "createdeco:industrial_iron_sheet",
 
     // duplicate light bulbs; electroenergetics:bulb has priority
     "#createmetallurgy:light_bulb",
@@ -78,6 +78,13 @@ ServerEvents.tags("item", (event) => {
     "cluttered:croissant",
     "cluttered:ham_sandwich",
     "cluttered:pancake_stack",
+
+    // Better fishing from create rancher
+    "create_integrated_farming:fishing_net",
+
+    //petrol parts we do not need.
+    "petrolsparts:brass_depot",
+    "petrolsparts:hydraulic_transmission",
   );
 
   event.add("poinky:non_hand_craftable", "");

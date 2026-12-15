@@ -6,7 +6,7 @@
 	bevelCogwheel = true
 	#.
 	#Enable default recipe for the Brass Depot
-	brassDepot = true
+	brassDepot = false
 	#.
 	#Enable default recipes for the Shaftless and Coaxial Small and Large Cogwheels
 	assemblage = true
