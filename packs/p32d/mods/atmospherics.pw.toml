@@ -1,16 +1,16 @@
 name = "ATMOSPHERICS"
-filename = "atmospherics-2.6.5-mc-1.21.1.jar"
+filename = "atmospherics-2.6.9-mc-1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ft2cYBpB/versions/yJJkB7Qc/atmospherics-2.6.5-mc-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/ft2cYBpB/versions/q3ieuyOZ/atmospherics-2.6.9-mc-1.21.1.jar"
 hash-format = "sha512"
-hash = "e01173f579a93035f278f53fcf253ad069b6413aa2d8aace777dcd4c023971ba6435abc43a7fd808766e2734ab0db721e93ccca155ae1b2dfdb42d2a553973c1"
+hash = "66940de441bfc9193c55ec68ecd6f6dc38bb6978c560c1c0c470a80d7451c91092ff005610b7089237331778acacf9e389bcaa7deef523b6647466242b3f35aa"
 
 [update]
 [update.modrinth]
 mod-id = "ft2cYBpB"
-version = "yJJkB7Qc"
+version = "q3ieuyOZ"
 
 [option]
 optional = true

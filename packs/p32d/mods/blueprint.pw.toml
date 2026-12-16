@@ -1,13 +1,13 @@
 name = "Blueprint"
-filename = "blueprint-1.21.1-8.2.4.jar"
+filename = "blueprint-1.21.1-8.2.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/VsM5EDoI/versions/OAKZpEVW/blueprint-1.21.1-8.2.4.jar"
+url = "https://cdn.modrinth.com/data/VsM5EDoI/versions/mXKFxfXV/blueprint-1.21.1-8.2.5.jar"
 hash-format = "sha512"
-hash = "84aa00f0e83b375ca7a7e7a8074ce9190b91c022387e97f12f7d068d3aabb15bd37a673eaabdfff9cf358d3e7630bd5614f7e67dcf690306163cef7b31d0e98a"
+hash = "9e9882e3b87ae8217436e1fe29704975ceab704f50609293a219e458c138530566079fe32ae06a3b3f1f54496a71f60fab018eb35435cf94b87938ef056daee0"
 
 [update]
 [update.modrinth]
 mod-id = "VsM5EDoI"
-version = "OAKZpEVW"
+version = "mXKFxfXV"

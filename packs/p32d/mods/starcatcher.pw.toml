@@ -1,13 +1,13 @@
 name = "Starcatcher"
-filename = "starcatcher-5.1-NEOFORGE-1.21.1.jar"
+filename = "starcatcher-5.3-NEOFORGE-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/h2jXvxNR/versions/ClTMLlSK/starcatcher-5.1-NEOFORGE-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/h2jXvxNR/versions/ZFdQwwQL/starcatcher-5.3-NEOFORGE-1.21.1.jar"
 hash-format = "sha512"
-hash = "d916c00c379bdcb77cd190d2154f059d97d126209d0834e42cf469755f03ab497bc69c75ccda3e0d8389b9e6bc54d142eb944e474b13ba6fa709419e55a3a6bc"
+hash = "78a512188ef3ffd727e76652e13c92de04e3bf121846144bb666fa15c7407ca77b7cfca64dfeca42ab185c15043847d3b48db6690b7a1b8b3d6775b4d9038e00"
 
 [update]
 [update.modrinth]
 mod-id = "h2jXvxNR"
-version = "ClTMLlSK"
+version = "ZFdQwwQL"

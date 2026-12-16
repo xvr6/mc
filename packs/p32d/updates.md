@@ -1,5 +1,9 @@
 # Update Changelogs
 
+## Update v3.2.10b
+
+- Updated [Adventurer Harness](https://www.curseforge.com/minecraft/mc-mods/adventurers-harness)
+
 ## Update v3.2.10a
 
 Added [Create Rancher](https://www.curseforge.com/minecraft/mc-mods/create-rancher)
