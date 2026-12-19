@@ -30,4 +30,19 @@ ServerEvents.recipes((event) => {
     CreateItem.of("minecraft:nether_star", 0.25),
     "minecraft:heart_of_the_sea",
   );
+
+  // Blaze Powder from gunpowder coal and yellow cake
+  event.recipes.create
+    .compacting(
+      [
+        Item.of("minecraft:blaze_powder", 2),
+        CreateItem.of("createnuclear:yellowcake", 0.9),
+      ],
+      [
+        "createnuclear:enriched_yellowcake",
+        "minecraft:gunpowder",
+        Item.of("minecraft:coal", 3),
+      ],
+    )
+    .superheated();
 });
