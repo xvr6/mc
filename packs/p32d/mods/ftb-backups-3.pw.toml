@@ -3,8 +3,8 @@ filename = "ftb-backups-3-21.1.6.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "9bf8f981da4798a2d10cae96242d3aa61dbd6635"
+hash-format = "sha512"
+hash = "7a9a5600b2fb63db009b2ea96a8e1384276d829f624852568b00ab0e64cb8d2d3ffc2775b7d5019865cac2cf99127b2933e85fc31978ae12ab12142ca00a8de8"
 mode = "metadata:curseforge"
 
 [update]

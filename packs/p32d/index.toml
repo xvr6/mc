@@ -1261,7 +1261,7 @@ metafile = true
 
 [[files]]
 file = "mods/botania-revived.pw.toml"
-hash = "1da3364745f3baccb2132fbf28313c12459280709f0e5f309c536b2282ba3516"
+hash = "543c6002daf25321f26f053ea763a3039c9ddcf8e1e4a754b30a1b48534c87b2"
 metafile = true
 
 [[files]]
@@ -1842,7 +1842,7 @@ metafile = true
 
 [[files]]
 file = "mods/cupboard.pw.toml"
-hash = "b3f22835a88837e84d2a37277a17c4e4078780bd06763947a8efd1b461da7199"
+hash = "51c0d799e2affa57affbe3d52daf34c688874bc7e9e927300654e6a9e5968fd0"
 metafile = true
 
 [[files]]
@@ -2112,7 +2112,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-backups-3.pw.toml"
-hash = "f74dbd85a7c3f9764095373cb86b0b06803ce597a00b0d898bbc03f56f53ceb4"
+hash = "b1e8f1ee2f71dd9e2e35d7ba6d831f953c7dbc638e88b9c5aecb24d63b0b8f1a"
 metafile = true
 
 [[files]]

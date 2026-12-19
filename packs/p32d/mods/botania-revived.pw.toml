@@ -3,8 +3,8 @@ filename = "Botania-Revived-1.21.1-3.0.8-NeoForge.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "fe5978527a79a0d16194f51801d6349dfa7c765e"
+hash-format = "sha512"
+hash = "27a8cefe5d36f9335430c6cbaad91b93107c98b93ac0f017fb445e29f85db1cf37ee6e152974c9a60fb58f08e4a66a39b8076f679df0655ae037cb9ef6355d1a"
 mode = "metadata:curseforge"
 
 [update]

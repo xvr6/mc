@@ -3,8 +3,8 @@ filename = "cupboard-1.21.1-4.4.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "2a2edafd91e922b76ef976a7edefa66f3aaa6f5f"
+hash-format = "sha512"
+hash = "c8a060eb687c99274f7566f029d8f890de01b861e86865d58264c115c9445e688a4e8ddb362e12e6882f35585e6d1c8c195700c688222e0b5a6f35fc1e15a382"
 mode = "metadata:curseforge"
 
 [update]
