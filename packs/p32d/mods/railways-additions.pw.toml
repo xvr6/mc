@@ -1,0 +1,13 @@
+name = "Railways Additions"
+filename = "railwaysuntold_additions-1.21.1-neoforge-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UTtUaTGf/versions/54ExzZLz/railwaysuntold_additions-1.21.1-neoforge-1.1.1.jar"
+hash-format = "sha512"
+hash = "3a26358c1f8d3e3018bf17a8fda5f9d5fb017cab3db529b012bc43431cbaaa8f7b2b566e85064b08afd37f19865c1f3fb8c8eb5e68a3a94d103eb15bd740cc0a"
+
+[update]
+[update.modrinth]
+mod-id = "UTtUaTGf"
+version = "54ExzZLz"

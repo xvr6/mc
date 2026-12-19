@@ -34,6 +34,30 @@ ServerEvents.recipes((event) => {
     "industrially_plated:blank_instruction_sign",
   );
 
+  // --- Copycats: andesite alloy instead of zinc ---
+  event.replaceInput(
+    {
+      or: [
+        { type: "minecraft:stonecutting", mod: "copycats" },
+        { type: "minecraft:stonecutting", mod: "createmoregirder" },
+        { type: "minecraft:stonecutting", mod: "create_train_parts" },
+        { output: "create:copycat_panel" },
+        { output: "create:copycat_step" },
+      ],
+    },
+    "create:zinc_ingot",
+    "create:andesite_alloy",
+  );
+  event.shapeless("create:andesite_alloy", ["copycats:copycat_block"]);
+
+  // Specific alternate recipe for a few other copycats
+  event
+    .shaped("loconautics:knuckle", [" A ", "SIS", "   "], {
+      A: "create:andesite_alloy",
+      S: "loconautics:industrial_iron_sheet",
+      I: "create:industrial_iron_block",
+    })
+    .id("loconautics:knuckle");
   // Recipes below that reuse an existing id via .id() replace the original.
 
   // --- Tinted glass: cheaper ---

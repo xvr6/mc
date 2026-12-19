@@ -6,16 +6,26 @@
 
 - Added:
   - [Create Rancher](https://www.curseforge.com/minecraft/mc-mods/create-rancher)
+  - [Create: Horns N' Whistles](https://modrinth.com/mod/create-horns-n-whistles)
+  - [Railways Untold](https://modrinth.com/mod/railways-untold) & [Railways Additions](https://modrinth.com/mod/railways-additions)
+    - Tracks will NOT pregenerate in existing worlds (i.e our servers), but the mod is at a state now where it can and should be used for new worlds!
+    - Tracks now also target modded villages (Dungeons & Taverns, Ribbits, Wildscapes), taverns, villager-staffed mineshafts (MMR) and snow forts (LTAB), alongside vanilla/BWG/Towns & Towers/Windswept villages
 - Major updates to:
   - [Adventurer Harness](https://www.curseforge.com/minecraft/mc-mods/adventurers-harness)
+  - [Create: Train Parts](https://modrinth.com/mod/create-train-parts)
+    - Notibly: all electric parts were disabled as we have energetics
+    - Wooden girder added as semaphore pole
+- ... and many more minor adjustments.
 
 ### Recipe Adjustments
 
+- Removed duplicate copper tools
+- All new copycats added by train parts are also made with andesite alloy
 - Create Rancher Adjustements:
   - Joists added as semaphore poles
   - Tannin crafting is now tag based
   - Tannic powder extraction is now done with boil stone
-  - while not an adjustment to rancher, removed fishing net from integrated farming as rancher adds a better one
+- Integrated Farming fishing net was removed as rancher adds a better one
 
 ## Update v3.2.10
 

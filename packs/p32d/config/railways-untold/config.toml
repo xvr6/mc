@@ -1,0 +1,552 @@
+#Railways Untold Configuration
+[track_clearing]
+	#Number of blocks to clear horizontally on each side of the track.
+	# Default: 3
+	# Range: 1 ~ 16
+	horizontalExpansion = 5
+	#
+	#Number of blocks to clear vertically above the track.
+	#In the open air the top two rows are trimmed at the corners: the row below the top clears
+	#horizontalExpansion - 1 each side and the top row horizontalExpansion - 2 (never less than 1).
+	#With the defaults (3 and 6) the half-widths from the rail up are 3,3,3,3,3,2,1, which still
+	#leaves a block of margin round the bundled train. Roofed bores, the side shared with a
+	#parallel line, bridges, stations, sidings and merges clear the full rectangle. A tunnel's
+	#smooth lining encloses the trimmed open-air shape; a bore dressed with blocks instead keeps
+	#the full rectangle.
+	# Default: 6
+	# Range: 2 ~ 32
+	verticalExpansion = 7
+	#
+	#Whether an open-air cutting gets sloped sides instead of sheer walls.
+	#Each side steps out one to three blocks for every block it rises (the batter varies along
+	#the line, and is always steeper than the hillside), starting at the edge of the cleared band
+	#and ending where it meets the natural ground, at most 12 blocks out. A side too steep or too
+	#high to meet the ground within that keeps a sheer rock face. Dirt left exposed on the steps
+	#turns to grass. Tunnel stretches open to the sky are smoothed the same way; the bored, roofed
+	#parts are not. The hill beside a tunnel portal's wings is stepped back from their tops.
+	#Only natural terrain is removed: tunnels, bridges, water, villages, stations,
+	#player areas and other lines are left alone, and a side-by-side pair is smoothed on its outer
+	#sides only.
+	groundSmoothing = true
+	#
+	#Whether the ground around a village or starting station is graded after it is built.
+	#Terrain rising beside the station is cut back, and a drop-off at its edge
+	#is filled, to a slope that meets the station's ground level; the slope varies around the
+	#station between 1:1 and 1:3. Where the ground falls away, the fill tapers out and down at
+	#1:1 to 1:2 until it meets the ground (up to 32 blocks out), as a mound topped with the
+	#ground's own blocks over a core of the foundation block. Water, tracks, tunnels, villages,
+	#other stations and player areas are left alone.
+	stationGroundGrading = true
+	#
+	#Whether the ground around an event structure is graded the same way.
+	eventGroundGrading = true
+
+#World Generation Settings
+#Controls which world types allow track generation
+[world_generation]
+	#Comma-separated list of chunk generator types where track generation is allowed.
+	#Uses the registry name of the chunk generator (e.g. 'minecraft:noise', 'minecraft:flat').
+	#Modded generators can be added by their full ID (e.g. 'bigglobe:scripted').
+	#Use 'all' (or '*') to allow every world type.
+	#Note that world presets such as Large Biomes are not generator types: their chunk generator
+	#is still 'minecraft:noise'. /railways worldtypes lists every dimension's chunk generator ID
+	#and whether it is allowed.
+	#Set to an empty string to disable generation in all world types.
+	generateInWorldTypes = "minecraft:noise,minecraft:flat"
+	#
+	#Whether track generation may start in a world that already existed before Railways Untold
+	#was added to it. Off by default so adding the mod to an existing world (or a downloaded map)
+	#does not lay track through it; worlds where generation has already begun are unaffected.
+	#While off, /railways pause and /railways radius still work on worlds that do generate.
+	#Applies to the legacy network only: the new generation (networkMode = PLAN) asks an operator
+	#in chat instead (/railways newgeneration yes|no), whatever this says.
+	generateInExistingWorlds = false
+	#
+	#Whether operators (or the single-player host) get a one-time chat tip after joining about
+	#chunk-generation performance: installing the C2ME mod, and raising the memory allocation
+	#when it is too low. Set to false to silence the tip.
+	performanceAdvice = true
+	#
+	#Whether players see an action-bar line ("Planning railway network: siting stations 37/110")
+	#while a planned (networkMode = PLAN) railway network takes more than a moment to plan, such as
+	#the first stations of a new world. Set to false to plan silently.
+	planningProgress = true
+	#
+	#New PLAN worlds only: plan the starting station and the railway lines near spawn while the
+	#world is being created, before its first chunks generate, so the land around spawn is shaped
+	#to them (with terrain.terrainShaping on) and the first trains set out sooner. World creation
+	#shows "Planning railway" and takes longer (about a minute on a fast machine). Existing
+	#worlds and LEGACY worlds are never affected. Off plans the network after the first player
+	#joins instead.
+	planAtWorldCreation = true
+	#
+	#The longest world creation waits for planAtWorldCreation, in seconds. Whatever is not
+	#planned by then is planned while the world runs, and chunks generated before their line was
+	#planned are not shaped. 0 skips the wait (and the world-creation planning).
+	# Default: 300
+	# Range: 0 ~ 3600
+	planAtWorldCreationWaitSeconds = 300
+	#
+	#PLAN worlds with terrain.terrainShaping: new chunks at the edge of a player's view wait
+	#up to this many seconds for the railway planned through them, so their ground is shaped to
+	#it; the edge of the world then loads a little later. Teleports, commands and other mods
+	#never wait. Ground that generates before its line is planned stays unshaped. 0 (the
+	#default for now) never waits; 45 is the tested value.
+	# Default: 0
+	# Range: 0 ~ 600
+	planAheadHoldSeconds = 45
+	#
+	#Whether vanilla villages (every structure in the #minecraft:village tag, including ones a
+	#data pack or mod adds to it) are kept from generating. Villages built beside Railways Untold
+	#stations are unaffected. While on, /locate and explorer maps only report villages that
+	#really exist, and track heads stop heading for vanilla villages.
+	#This changes world generation: switching it in an existing world only affects chunks
+	#generated afterwards, so villages already generated stay, and a village cut by the border
+	#between old and new chunks is left as a seam.
+	#Always on in a world whose networkMode is PLAN (PLAN builds its own hub villages),
+	#whatever this is set to. LEGACY worlds follow this setting.
+	disableVanillaVillages = false
+	#
+	#Whether a NEW world builds its whole railway underground: every line is a lined tunnel
+	#at undergroundRailY, under land and sea alike. Read when a world is first loaded and kept
+	#with that world; changing it later does not change an existing world.
+	undergroundNetwork = false
+	#
+	#The Y the rails of an underground world run at (hubs and stations sit at it; a line
+	#dips up to 16 blocks below it only to pass under another line). Read when a world is first
+	#loaded and kept with that world. Has no effect unless undergroundNetwork is true.
+	# Default: 0
+	# Range: -2048 ~ 2048
+	undergroundRailY = 0
+
+#Feature Toggles
+[features]
+	#Whether to place a starting train at world generation.
+	#If false, only the track network will be generated.
+	startingTrain = false
+	#
+	#Whether track branches (junctions) are enabled.
+	#If false, tracks will only generate as a single continuous line.
+	branchesEnabled = true
+	#
+	#Whether branches can create additional branches (recursive branching).
+	#If false, only the main track lines can create branches.
+	#Has no effect if branchesEnabled is false.
+	recursiveBranchingEnabled = true
+	#
+	#Maximum depth for recursive branching.
+	#1 = one level of branches, 2 = branches can branch once, 3 = two levels of recursive branches, etc.
+	#Setting to 0 means unlimited branch depth which could affect performance.
+	#Only applies when recursiveBranchingEnabled is true.
+	# Default: 3
+	# Range: 0 ~ 10
+	maxBranchDepth = 3
+	#
+	#Maximum number of simultaneously active track heads (including main tracks and all branches).
+	#Limits how many track lines can be generating at once.
+	#Setting to 0 means unlimited heads which could affect performance.
+	# Default: 15
+	# Range: 0 ~ 100
+	maxActiveHeads = 12
+	#
+	#Minimum distance in blocks between consecutive branches from the same track head.
+	#After spawning a branch, the parent head must travel this distance before branching again.
+	# Default: 150
+	# Range: 50 ~ 1000
+	minBranchSpacing = 500
+	#
+	#Approximate distance in blocks between hubs, and between stations, in a PLAN world (the
+	#cell size of the network plan's hub and station layers). Smaller values give a denser
+	#network. Read when a world's plan is first made and kept with that world; LEGACY worlds
+	#do not use it.
+	# Default: 640
+	# Range: 200 ~ 5000
+	stationSpacing = 1750
+	#
+	#How heads pick their targets in a NEW world. The mode is pinned per world on
+	#its first load and never changes after.
+	#PLAN (default) = heads follow the planned hub and trunk network, with its own hub villages.
+	#LEGACY = the village-driven planner that targets vanilla villages.
+	#Allowed Values: LEGACY, PLAN
+	networkMode = "PLAN"
+	#
+	#Whether tracks should seek out and path toward structures for station placement.
+	#Which structures are targeted is configured via biome settings data packs (structure_target_tags).
+	#When disabled, tracks will not target any structures regardless of data pack settings.
+	structureTargeting = true
+	#
+	#Whether tracks should avoid obstacles by turning.
+	#When enabled, tracks will curve around structures, terrain obstacles, and other hazards.
+	#When disabled, tracks will go straight through all terrain (tunneling through mountains,
+	#descending into ravines) without ever turning.
+	allAvoidance = true
+	#
+	#Treat chunks players have spent significant time in as obstacles, so generated track
+	#detours around bases and builds. Uses the chunk's InhabitedTime, which only grows while
+	#a player is within 128 blocks, so track the mod loads on its own never counts.
+	#Clearing also refuses to remove blocks inside such a chunk.
+	inhabitedChunkAvoidance = true
+	#
+	#Minimum InhabitedTime (ticks a player has been within 128 blocks) before a chunk is
+	#treated as a player area. 72000 = 1 hour. Every chunk within 128 blocks of a player
+	#accrues it, so a lower value also turns wherever a player merely stands for that long
+	#(watching a head build, for example) into a no-clearing area. Takes effect at once, no
+	#rescan needed; route planning only remembers chunks with at least 6000 ticks (5 minutes).
+	# Default: 72000
+	# Range: 0 ~ 7200000
+	inhabitedChunkAvoidanceTicks = 72000
+	#
+	#Keep explosions (creepers, ghasts, withers, TNT) from destroying track.
+	#Protects every block in the railwaysuntold:explosion_protected block tag - which
+	#includes all Create-style track via #create:tracks - plus the blocks of this mod's
+	#own stations and tunnel shells. Does not affect player mining.
+	protectTracksFromExplosions = true
+	#
+	#Enable side-by-side dual track mode.
+	#Two parallel tracks with opposite travel directions.
+	#Separation between the lines is sideBySideSeparation below.
+	sideBySideTracks = true
+	#
+	#Distance in blocks between the two track centrelines in side-by-side mode.
+	#0 = automatic (horizontalExpansion * 2, minimum 5). An explicit value below 2 is
+	#treated as 2: two rails need at least one clear column between them.
+	#5 leaves four blocks between the rails.
+	# Default: 0
+	# Range: 0 ~ 32
+	sideBySideSeparation = 6
+	#
+	#Whether the two side-by-side lines share one structure: a single tunnel bore
+	#and a single bridge deck span both lines, with nothing built between them.
+	#When false each line bores its own tunnel and decks its own bridge, so a tunnel
+	#wall or two railings stand between the tracks.
+	#Smooth tunnels ignore this: two lines too close for a bore each always share one
+	#bore, with one chamber where a branch, join or crossing meets the pair, and two
+	#lines far enough apart always get a bore each.
+	sideBySideSharedStructures = true
+	#
+	#Whether a head running parallel and adjacent to another line should merge into it.
+	#When enabled, a head that meets another track running its way merges in (curving across
+	#when touching, or steering over from up to ~70 blocks away) instead of running side by side.
+	#When disabled, parallel lines are left as separate side-by-side tracks.
+	parallelMergeEnabled = true
+	#
+	#Enable rail sidings (passing loops).
+	#When enabled, long straight sections of track will occasionally
+	#generate a parallel siding that diverges and reconnects.
+	sidingsEnabled = true
+	#
+	#Track width/gauge.
+	#Values: standard, wide, narrow.
+	#Non-standard values require Steam 'n' Rails.
+	#Note: phantom tracks only support standard gauge.
+	gauge = "standard"
+	#
+	#Which rail mod provides the tracks when more than one supported one is installed.
+	#Values: create, immersive_railroading.
+	#Ignored when only one supported rail mod is installed. Once a world has
+	#generated track, its backend is pinned and this option no longer changes it.
+	defaultTracks = "create"
+
+#Bridge Settings
+#Controls bridge decking placement (pier spacing comes from the railing pattern NBT)
+[pillars]
+	#
+	#How a bridge's deck and piers are built.
+	#SMOOTH = rendered Create-style stone viaduct.
+	#BLOCKS = legacy NBT-stamped deck/pillars.
+	#Allowed Values: SMOOTH, BLOCKS
+	bridgeStyle = "SMOOTH"
+	#
+	#How an underwater (ocean) tube is built.
+	#SMOOTH = rendered round subway tube with a portal (boat section + headwall) at the water line.
+	#GLASS = legacy glass-block tube.
+	#Allowed Values: SMOOTH, GLASS
+	tubeStyle = "SMOOTH"
+
+#Terrain Detection
+#Controls how the track generator detects and responds to terrain features
+[terrain]
+	#
+	#Allow curves to climb or descend while turning, up to the same grade as straight track
+	#(1:slopeRun). The track never rolls: a graded curve stays level side to side.
+	#When false, curves are level and elevation changes happen on the straights (the old
+	#behaviour), except where a bridge, tunnel or tube ramp needs a turn to keep descending.
+	gradedCurves = true
+	#
+	#PLAN worlds: shape the ground to the planned line as chunks generate, so the land
+	#looks as if it was always an embankment or a cutting where the rail runs up to 8 blocks
+	#above or below it, with the biome's own surface on top. Chunks that already exist are
+	#left alone; water, decks, tunnels and hubs are never shaped. Off generates natural
+	#terrain and leaves the work to the track builder's own fill and clearing. A world keeps
+	#the value it was created with.
+	terrainShaping = true
+	#
+	#Run component of the maximum grade: the track may climb one block
+	#per this many blocks of horizontal travel.
+	#The default 1:20 (5%) is about the steepest an adhesion mainline ever ran:
+	#Saluda Grade was 4.7% and the Madison Incline 5.9%; ordinary mainlines are
+	#1-2.2%. A grade of 1:4 (25%) is rack-railway territory, and it is also Create's
+	#own hard placement limit - a track cannot be laid steeper. Create also treats a
+	#straight steeper than about 22.5% as a curve and slows trains on it, so 1:4
+	#grades cost speed as well as comfort. The planner clamps every climb and
+	#descent to this grade and routes around terrain it cannot climb within it.
+	# Default: 20
+	# Range: 1 ~ 20
+	slopeRun = 16
+	#
+	#Minimum curve radius in blocks (metres).
+	#The tightest curve the planner will ever lay, and the radius it SIZES the route
+	#at: a turn is assumed to eat this many blocks of ground in front of itself, the
+	#arrival runway is reserved around it, and a lateral correction cannot shift the
+	#track less than about 0.59 of it. Where there is room a corner is laid wider
+	#(see preferredCurveRadius); this is the floor it falls back to and it is never
+	#violated. Smaller values allow tighter turns but read as toy-train geometry and
+	#can cause train navigation issues; larger values give sweeping track that needs
+	#more room to reach a target exactly.
+	#For scale, 25 is tram geometry and 40 tight narrow-gauge or mountain geometry:
+	#the Rhaetian Railway's minimum is 100 m, the Harz lines' 60 m, trams turn in
+	#about 25-30 m. Create slows a train to its curve speed on every curve regardless
+	#of radius, so the radius is about how the line looks and fits the terrain, not
+	#how fast it runs. Larger values also lengthen the straight a head must lay
+	#before it can turn, so a line met just ahead of the tip is harder to escape.
+	# Default: 25
+	# Range: 10 ~ 50
+	minCurveRadius = 25
+	#
+	#The curve radius in blocks every turn is laid at WHERE IT FITS.
+	#A corner is tried at this radius first; when its legs are too short for it - the
+	#straight behind the turn cannot give back enough ground, or what is left after the
+	#turn would not leave the next corner its own room - it falls back rung by rung
+	#toward minCurveRadius, which stays the true floor and is never violated. The
+	#corridor search spaces its corners for this radius wherever the terrain allows
+	#and for the minimum where it does not; the arrival runways and every reserve
+	#keep being sized at the minimum, so a larger preferred radius never makes a
+	#target unreachable: it only decides how the corner LOOKS when there is room for
+	#it. A 90-degree arc at 60 is about 94 blocks of track and is placed as two
+	#beziers meeting at an invisible track node. Values below minCurveRadius mean the
+	#minimum. For scale, 60 m is the Harz lines'
+	#minimum and 100 m the Rhaetian Railway's; a real mainline sweeps far wider still.
+	# Default: 60
+	# Range: 10 ~ 100
+	preferredCurveRadius = 60
+	#
+	#Curves at least this many blocks in radius are taken at full speed.
+	#Create caps a train at its trainTurningTopSpeed on ANY curved track, however gentle
+	#the curve, which makes a sweeping mainline corner as slow as a tram loop. A curve
+	#whose radius is at or above this value is exempt from that cap and driven at the
+	#train's top speed; tighter curves keep Create's own limit. 0 disables the exemption
+	#so every curve slows the train as Create ships it. Straight beziers (an oblique run,
+	#a diagonal) are always exempt regardless of this value. Only the automatic
+	#navigation cap is affected; a manually driven train keeps Create's behaviour.
+	# Default: 50
+	# Range: 0 ~ 1000
+	fullSpeedCurveRadius = 50
+	#
+	#Prefer keeping the line straight while it is off the ground. While a run is a BRIDGE -
+	#a water crossing, a ravine or camel-hump bridge, a city viaduct, a track-Y-band
+	#viaduct, or the ramp that carries a grade-separated crossing over another line - the
+	#planner tries to lay the deck straight and take its curves on the ground either side.
+	#Real bridges rarely curve.
+	#This is a preference, not a ban: smooth bridges build a curved deck
+	#properly, so where there is no dry ground in reach (an island chain, a long causeway,
+	#a head that starts over open water) the line still bends on the deck.
+	#Straight, not cardinal: a deck laid on a bearing is as straight as one laid due north,
+	#so an oblique span or a 45-degree diagonal one is fine. What the setting discourages is
+	#bending mid-deck: a drifting span is laid straight and its sideways offset is carried
+	#to the first run back on the ground, and the corridor search prices a turn over water
+	#so corners drift onto dry ground where it is close by.
+	#Renamed from straightBridgesOnly (2026-10); a value set under the old name is not carried
+	#over.
+	#Turn it off to get the older behaviour, where a crossing was compiled like any other
+	#stretch of corridor and bent mid-span freely.
+	preferStraightBridges = true
+	#
+	#Cross the ocean on one straight line. Where a route crosses the sea, the planner looks
+	#for a single straight chord from shore to shore on a track heading, with a tube under
+	#the water or a bridge over it, and takes every curve on the land either side. When no
+	#such chord fits, or the route planned along it fails a check, the crossing is planned
+	#as before. Rivers and lakes are unaffected.
+	crossingChord = true
+	#
+	#Switchback down to an ocean tube. When a straight ocean crossing wants a tube but the
+	#land either side is too short for the dive, the line may wind down on dry land first:
+	#parallel lanes joined by graded hairpins, at most four lanes and 600 blocks of extra
+	#route a side. Off: such a crossing is bridged.
+	crossingSnake = true
+	#
+	#Minimum height above sea level for bridge decks over the ocean. A crossing is
+	#"ocean" when any of its route samples reads as ocean from the seed's continentalness
+	#noise - the vanilla ocean biome band - so a river mouth that opens onto the sea takes
+	#this height throughout. Keeps river bridges low while ocean bridges can be raised, e.g.
+	#tall enough for airships to pass under. A tall deck needs long
+	#approach ramps at the configured slope on both shores. 0 leaves ocean crossings at
+	#the water surface.
+	#Note that an ocean crossing longer than maxWaterBridgeLength is tunnelled under the water
+	#only where its boat channels can begin at the coastline on both sides; every other ocean
+	#crossing is bridged at this height. Set maxWaterBridgeLength to 0 to bridge them all.
+	# Default: 5
+	# Range: 0 ~ 32
+	bridgeOceanDistance = 5
+	#
+	#The longest water crossing, in blocks, that is still bridged. Measured between the
+	#first and last water-flagged route samples, which are 8 blocks apart. An ocean crossing
+	#longer than this goes UNDER the water, in a tube that grades down at one shore and back
+	#up at the other, only when its open brick boat channels can begin at
+	#the coastline on both sides; otherwise it is bridged, or very wide water is gone round
+	#when the way round is short enough. Rivers and lakes are always bridged.
+	#Set to 0 to never tunnel: every crossing is bridged, however long.
+	# Default: 30
+	# Range: 0 ~ 4096
+	maxWaterBridgeLength = 30
+	#
+	#Lowest Y the planned track may run at. Ground below it is crossed
+	#on a viaduct: a bridge deck at this Y with piers down to the ground, however low the
+	#ground is or however long the run. The route planner stops routing around low ground
+	#it is going to bridge anyway. Any value at or below the world's bottom means no floor;
+	#the default -2048 is below every world's bottom. A floor above the world's top is
+	#lowered to the highest Y track can still be laid at, and a floor above trackMaxY
+	#disables the band with a warning in the log.
+	#A station is only built where the village ground is inside the band; a village whose
+	#station would fall outside it is passed by without a station. The starting station
+	#and the track tips the network already has are never moved: the line ramps between
+	#them and the band at the configured grade. Set trackMinY and trackMaxY equal for a
+	#fixed-Y railway.
+	# Default: -2048
+	# Range: -2048 ~ 2048
+	trackMinY = -2048
+	#
+	#Highest Y the planned track may run at. Ground above it is bored
+	#through: a lit tunnel at this Y under the mountain, however wide it is. Any value at or
+	#above the world's top means no ceiling; the default 2048 is above every world's top. A
+	#ceiling below the world's bottom is raised to the lowest Y track can still be laid at.
+	#Water crossings keep their bridge deck even where it sits above the ceiling.
+	# Default: 2048
+	# Range: -2048 ~ 2048
+	trackMaxY = 2048
+
+#Tunnel Settings
+#Controls tunnel decoration: lighting and the facade walls
+[tunnels]
+	#
+	#How a land tunnel is built.
+	#SMOOTH = rendered stone-lined tunnel with portals at its mouths and lined chambers where
+	#lines fork under a hill. A covered stretch it cannot line is left as bare rock with lights.
+	#BLOCKS = the older style: tunnel walls of facade blocks with wall torches.
+	#The two are never mixed. A change applies to tunnels dug after it; tunnels already
+	#built keep their style.
+	#Allowed Values: SMOOTH, BLOCKS
+	tunnelStyle = "SMOOTH"
+	#Distance in blocks between light placements in tunnels.
+	#Lights are placed on both walls at this interval.
+	#Lighting block type is configured via biome settings data packs.
+	# Default: 14
+	# Range: 2 ~ 64
+	lightSpacing = 14
+	#
+	#Whether tunnel walls also fill open space - caves, ravines, air pockets - so a tunnel
+	#is fully enclosed. Off by default: a tunnel that crosses a cave opens out into it.
+	#Turn it on before the tunnels are dug: the bores dug while it is on are remembered so a
+	#wall is never built into a neighbouring tunnel, but tunnels dug while it was off are not.
+	encloseTunnels = true
+
+#Immersive Railroading Settings
+#Only used when the Immersive Railroading track backend is active
+[ir_integration]
+	#
+	#Immersive Railroading track definition id used for generated track.
+	#Built-in values include: default, concrete, railsonly, track.
+	irTrackType = "default"
+	#
+	#Track gauge in meters (1.435 = standard gauge).
+	# Default: 1.435
+	# Range: 0.2 ~ 3.0
+	irGauge = 1.435
+	#
+	#Preferred radius for ordinary IR curves in blocks.
+	#IR supports much larger geometry than Create; 128 produces broad mainline curves.
+	# Default: 128
+	# Range: 16 ~ 1000
+	irMinCurveRadius = 128
+	#
+	#Maximum IR grade as 1 block of rise per this many horizontal blocks.
+	#100 is a 1% railroad grade; larger values are gentler.
+	# Default: 100
+	# Range: 16 ~ 1000
+	irSlopeRun = 100
+	#
+	#What to do when Immersive Railroading reports a segment cannot be built
+	#(missing solid ground / blocked cells).
+	#FORCE: place anyway (worldgen already prepared the terrain).
+	#SKIP: fail the segment so the planner picks another route.
+	#RETRY: defer and retry the segment later.
+	irOnValidationFail = "FORCE"
+	#
+	#Block id rendered by IR as the track's native rail bed.
+	#Blank uses minecraft:gravel; set to 'none' to disable.
+	irRailBed = "minecraft:gravel"
+	#
+	#Block id IR places into gaps below its physical track cells.
+	#Blank uses non-falling minecraft:cobblestone; set to 'none' to disable.
+	irRailBedFill = "minecraft:cobblestone"
+
+#Debug Settings
+[debug]
+	#Verbose diagnostic logging for a bug report. Set to true and restart the world (or just save
+	#this file), reproduce the problem, then send logs/latest.log.
+	#Warning: writes several MB of log a minute. Leave it off for normal play.
+	verboseLogging = false
+
+#Station and Train Settings
+[station_train]
+	#Whether to place a station at the starting track area with the starting train.
+	#Has no effect if startingTrain is disabled.
+	stationAtStart = true
+	#Forces the model of the starting station to one station definition, ignoring its weight and biome lists.
+	#Empty (the default) picks the starting station like any other.
+	#The value is a station definition id, such as railwaysuntold:default_station. The ids are the file names under
+	#data/<namespace>/railwaysuntold/stations/ in this mod and in any data pack that adds stations
+	#(this mod ships default_station, small_station and london_underground).
+	#The station must still suit the world: an underground world takes only underground stations, a surface world only
+	#surface ones, and a station with worldgen false or no appearances left is refused.
+	#If the id is unknown or the station does not suit the world, a warning is logged and the normal pick is used.
+	#Affects only the starting station of a new world; the stations of villages and hubs are not changed.
+	startingStationModel = ""
+
+#Event Settings
+[events]
+	#Enable placing event schematics along tracks.
+	#Covers the built-in events and any added by data packs
+	#(data/<namespace>/railwaysuntold/events/*.json + data/<namespace>/structure/*.nbt).
+	customEvents = true
+	#
+	#Minimum distance in blocks between events.
+	#After placing an event, the track must travel this far before another can appear.
+	# Default: 500
+	# Range: 100 ~ 5000
+	eventSeparationMinDistance = 500
+	#
+	#Chance (percent) of placing an event once minimum distance is met.
+	#Checked each track segment after the minimum distance requirement.
+	# Default: 15
+	# Range: 1 ~ 100
+	eventChance = 15
+
+#LostCities Integration
+#Controls station placement in LostCities worlds (detected automatically).
+[lostcities]
+	#Whether to seek LostCities city centers as station targets when in a LostCities world.
+	lostCitiesIntegrationEnabled = true
+	#
+	#Minimum distance in blocks between stations in a LostCities world.
+	#City centers can be very dense (a world-city profile places one every few chunks);
+	#this gate thins them so stations look natural.
+	# Default: 600
+	# Range: 100 ~ 10000
+	lostCitiesStationSpacing = 600
+	#
+	#Last-resort tunnelling UNDER a LostCities city body when a head can neither route
+	#around the city nor cross it overhead via the street viaduct. When off, a boxed-in
+	#head retires (its normal behaviour); when on, the planner bores a deep tunnel beneath
+	#the buildings instead.
+	cityUnderTunnelEnabled = true
+	encloseTunnels = false

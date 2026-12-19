@@ -85,6 +85,27 @@ ServerEvents.tags("item", (event) => {
     //petrol parts we do not need.
     "petrolsparts:brass_depot",
     "petrolsparts:hydraulic_transmission",
+
+    //Create Train parts electric train components; energetics preferred
+    "create_train_parts:modern_catenary_connector",
+    "create_train_parts:wooden_catenary_connector",
+    "create_train_parts:catenary_wire",
+    "create_train_parts:power_cable",
+    "create_train_parts:catenary_generator",
+    "create_train_parts:modern_pantograph",
+    "create_train_parts:wooden_pantograph",
+    "create_train_parts:train_accumulator",
+
+    // Remove duplicate copper tools; kept ones with better textures
+    "minecraft:copper_sword",
+    "minecraft:copper_axe",
+    "minecraft:copper_pickaxe",
+    "minecraft:copper_hoe",
+    "minecraft:copper_shovel",
+    "create_sa:copper_helmet",
+    "create_sa:copper_chestplate",
+    "create_sa:copper_leggings",
+    "create_sa:copper_boots",
   );
 
   event.add("poinky:non_hand_craftable", "");

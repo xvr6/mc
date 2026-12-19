@@ -1,0 +1,13 @@
+name = "Railways Untold"
+filename = "railwaysuntold-1.21.1-neoforge-1.2.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R7r9n6Wu/versions/IgwT6COh/railwaysuntold-1.21.1-neoforge-1.2.4.1.jar"
+hash-format = "sha512"
+hash = "a4a91a80ac96ff1e61ef46dbc5e8f48a06793a19991a691756d970a910c9e60158887c5b27b8d0c83f3d1f00d7da149e61edcc256ec3c641d6f85c247853a65e"
+
+[update]
+[update.modrinth]
+mod-id = "R7r9n6Wu"
+version = "IgwT6COh"

@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#nova_structures:taverns", "required": false },
+    { "id": "nova_structures:village_birch", "required": false },
+    { "id": "nova_structures:village_jungle", "required": false },
+    { "id": "nova_structures:village_swamp", "required": false },
+    { "id": "ribbits:ribbit_village", "required": false },
+    { "id": "wildscapes:swamp_village", "required": false },
+    { "id": "kobolds:kobold_den", "required": false },
+    { "id": "wildscapes:swamp_village_derelict", "required": false },
+    { "id": "mmr:mineshaft", "required": false },
+    { "id": "mmr:mushroom_mineshaft", "required": false },
+    { "id": "#biomeswevegone:village", "required": false }
+  ]
+}

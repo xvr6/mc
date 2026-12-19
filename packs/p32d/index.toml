@@ -121,6 +121,10 @@ file = "config/quark-common.toml"
 hash = "7e87175d8f53b26017a0b52a1dd425c2bbe8cb30c8077b9422b959d30c1e47c0"
 
 [[files]]
+file = "config/railways-untold/config.toml"
+hash = "54b2a066873120f3400b33dbcbb34973958379c2c67c0d7319b9e01d397fd953"
+
+[[files]]
 file = "config/sparsestructures.json5"
 hash = "90949632c4aa693c9c9761c282c7e640aabe61d5d6944fc7cf07909395b4d8b2"
 
@@ -229,8 +233,16 @@ file = "datapacks/poinky-additions/data/poinky/dimension_physics/overworld.json"
 hash = "5f42fb7ec4d3b72f738563730fcb22dca949816b06b78291e74fe2924f5f77d7"
 
 [[files]]
+file = "datapacks/poinky-additions/data/poinky/railwaysuntold/biome_settings/village_targets.json"
+hash = "7477ee12d65aa78e909a9f8c5bea7ae1f4c67b48482fc3662345821f93f80ff8"
+
+[[files]]
 file = "datapacks/poinky-additions/data/poinky/recipe/casting_in_table/void_steel.json"
 hash = "b1e398fb740f24fe67a2b32e8a228fd1e6eef0ac69267a6f0f74b6a11d3fe4d2"
+
+[[files]]
+file = "datapacks/poinky-additions/data/poinky/tags/worldgen/structure/railway_targets.json"
+hash = "a574af59d61b955db222b53bbd8d4c1e32ed83eef9753868bfc93e1d0f9e3d36"
 
 [[files]]
 file = "datapacks/poinky-additions/pack.mcmeta"
@@ -1007,7 +1019,7 @@ hash = "ffc51aec914416126b793f8f13a586a411bfa1d1bb015dcc2dfbd770c0f105b6"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/decor/decorative.js"
-hash = "da024aa36ccb8b1aec7b205c54dcfdb325a1e4b334d5ea4af64e073a4fcf34cc"
+hash = "6898f84c9746a3d9407fc94b57fac7a560c8718b0b38a6ea0a1a694f32b05f48"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/decor/dyes.js"
@@ -1067,7 +1079,7 @@ hash = "fb6102acd11a56cc4741633df04c3e7db0d3013b146858e52a4532627325d5d9"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/tech/kinetics.js"
-hash = "bcd86a41e0102399d11386c0a6988d3a1592badd4c110efc2b4af28d422c965a"
+hash = "cf0fccbcf6b96b2b1a7405202855883639c1bfcf552f4b9f75d906045d6deb8d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/tech/metallurgy.js"
@@ -1079,11 +1091,11 @@ hash = "1875f9b628d2f72672dae9f6149d56bc28cbb7e2af2b95046e55503e89135993"
 
 [[files]]
 file = "kubejs/server_scripts/tags/blocks.js"
-hash = "c83cd1d4b2dbb5d6f54cac4a43183683b8bb8ce2f3a1a18d85cd9cfda497e790"
+hash = "fb3816a6f99aed8bf552b3d656248a96dbe046d19aa6e5b2796147be8e95002f"
 
 [[files]]
 file = "kubejs/server_scripts/tags/items.js"
-hash = "6881fe13a5b6fe70c25a9e68f70bb56c83135e647fab70b5ac48d8e89e4be9e8"
+hash = "81d47fc29ad073a97bbc610c336a073d30b3902a77ca8f6d180bdbe5611ca9f0"
 
 [[files]]
 file = "kubejs/server_scripts/tooltips.js"
@@ -1371,7 +1383,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "8eef8fab893443096c7545526fd1bc600e2984627a06d8e6d2079e081333cdc8"
+hash = "941164537a95227e950f0ef427e82faf86760711e19c9a799b8059891024d6e5"
 metafile = true
 
 [[files]]
@@ -2382,7 +2394,7 @@ metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
+hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
 
 [[files]]
@@ -2582,7 +2594,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-effects.pw.toml"
-hash = "5b1a65ba7e37adb4877c904d108de56505fa6f38b2aac6a4df48932059b3f31a"
+hash = "4f3a223de75e5f7f2554e3ae479295f24ddd4efcfab4610243c1fd3d638f063e"
 metafile = true
 
 [[files]]
@@ -2693,6 +2705,16 @@ metafile = true
 [[files]]
 file = "mods/quick-paths.pw.toml"
 hash = "ab3424802d5a831833e9a091d9ef517636e588c6033479c94f00a003e99777b5"
+metafile = true
+
+[[files]]
+file = "mods/railways-additions.pw.toml"
+hash = "57028def0ceeef8286ba1a7d5150addf56017b5f46cb53c883a379a09052c93f"
+metafile = true
+
+[[files]]
+file = "mods/railways-untold.pw.toml"
+hash = "7ec500b58e7ebf80e15ac076a052424f952e6c053d841ab46ac39df33ab438ea"
 metafile = true
 
 [[files]]
