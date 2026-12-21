@@ -1,13 +1,13 @@
 name = "PatPat [Mod & Plugin]"
-filename = "PatPat-1.3.1+1.21.1+neoforge.jar"
+filename = "PatPat-1.4.0+1.21.1+neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/dw7LChq9/versions/VKC3j9lS/PatPat-1.3.1%2B1.21.1%2Bneoforge.jar"
+url = "https://cdn.modrinth.com/data/dw7LChq9/versions/bbs1WlQG/PatPat-1.4.0%2B1.21.1%2Bneoforge.jar"
 hash-format = "sha512"
-hash = "a401c5687f8cc20c5c8c2f07bc04fcfaf8df64fcb343bef1a811e367814542633e93765facc0af280a5d427c9c7ecacdb7492d202d8b1ad4d9dfa28ab239e72f"
+hash = "e2bfa52a4b02c704b774259b270d71a0856d9420bf65f9968323b62e2bb648e80d81aeb83df546e018f970a6e443a39362d1f153ea8b5d7e8d52e30cd8e50b98"
 
 [update]
 [update.modrinth]
 mod-id = "dw7LChq9"
-version = "VKC3j9lS"
+version = "bbs1WlQG"

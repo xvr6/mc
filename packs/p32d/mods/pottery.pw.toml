@@ -1,13 +1,13 @@
 name = "Pottery"
-filename = "pottery-1.1.0-neoforge-mc1.21.jar"
+filename = "pottery-1.1.1-neoforge-mc1.21.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/iiuzmkWd/versions/3xoGZwoB/pottery-1.1.0-neoforge-mc1.21.jar"
+url = "https://cdn.modrinth.com/data/iiuzmkWd/versions/X42b1d2o/pottery-1.1.1-neoforge-mc1.21.jar"
 hash-format = "sha512"
-hash = "36d2d137b4f437ca23424d5e26011676f42a11354450028bd25483d0a9f625faad857774a4e01587593345442e81032523bad3b85c19b5844fafe99fba43b407"
+hash = "8f490791716bad5d565ece2acb1188ab3188363377147f70de68c074d0b5d27e3d507add911b8e9e94e4ed13c3b4e77bd8a83835d551537a1a3c5e76bffb30d0"
 
 [update]
 [update.modrinth]
 mod-id = "iiuzmkWd"
-version = "3xoGZwoB"
+version = "X42b1d2o"

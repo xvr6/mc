@@ -1,13 +1,13 @@
 name = "Create Rancher"
-filename = "createrancher-1.21.1-1.0.6.jar"
+filename = "createrancher-1.21.1-1.0.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "c74ab55d1df36dcde91e822d8f7bb99beae5638a1ea4607b98aa965d22ae26d7ccba1fefc23d2647053212ef26e6cbdee6ed280adae3ec6307f91b70ba0c915f"
+hash = "dce33ec4efa8b58ae257eef499d4cf06fcb05beee75f0631de8da1378e288f729a2f891543b08e1115adf65b1156f9af4f1b8f205203a390e4b612c6aee705bb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9737249
+file-id = 10534718
 project-id = 1773456

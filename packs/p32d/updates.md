@@ -1,5 +1,15 @@
 # Update Changelogs
 
+## Update v3.2.12
+
+### Mods
+
+- Added [Living Wind](https://modrinth.com/mod/living-wind)
+- Sizeable update to [Loconautics](https://modrinth.com/mod/loconautics)
+- Performance mod [Felovium](https://www.curseforge.com/minecraft/mc-mods/flerovium)
+- Switch of weather mod back to create sky
+- More updates
+
 ## Update v3.2.11
 
 ### Mods

@@ -5,10 +5,11 @@ ServerEvents.tags("block", (event) => {
   event.add(
     "railways:semaphore_poles",
     "#createmoregirder:girder",
+    "#createrancher:joists",
     "electroenergetics:concrete_pole",
     "create_train_parts:pole",
     "create_train_parts:crossing",
-    "#createrancher:joists",
+    "create_train_parts:wooden_girder",
     "create_train_parts:wooden_grider",
   );
 
