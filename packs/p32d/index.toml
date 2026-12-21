@@ -214,7 +214,7 @@ hash = "f8f52ba5945df35b62becf770d7f0932603f8a65dc69a456c763d1ff8181aa57"
 
 [[files]]
 file = "config/yosbr/config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
-hash = "54f30ff79d9dc553982e810ad9e55e6cce9c6abbc209737f739d393d92161ac4"
+hash = "e9434bf660bd7dd68f4e3e62f92487cf33363a9a6725d714acba77c2a9e6b53b"
 
 [[files]]
 file = "config/yosbr/config/xaero/world-map/client.cfg"
@@ -1133,11 +1133,6 @@ hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
 metafile = true
 
 [[files]]
-file = "mods/advanced-weather.pw.toml"
-hash = "9649ec6e0a96dc908c6a8b79878d62dad6c53109cf71636aa31a9a7aa066dbc4"
-metafile = true
-
-[[files]]
 file = "mods/advancedperipherals.pw.toml"
 hash = "73576662287c48ef64866be14445a6e8b52829a1da6e65800d0917f813206220"
 metafile = true
@@ -1743,6 +1738,11 @@ metafile = true
 [[files]]
 file = "mods/create-ratatouille.pw.toml"
 hash = "a8ee3f904904738b7b87b032e17739fb76752e6a0080b8f7d435b91f236aaaf3"
+metafile = true
+
+[[files]]
+file = "mods/create-sky.pw.toml"
+hash = "d16e8abf54b632d1a212ba09ed82dc88e64f7d7a8a07057bcfb41734b32db704"
 metafile = true
 
 [[files]]
